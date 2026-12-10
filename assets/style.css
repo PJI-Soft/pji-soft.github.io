@@ -66,3 +66,9 @@
   .info td{padding:12px 0;border-bottom:1px solid var(--line);color:var(--muted)}
   .info td:first-child{color:var(--text);width:40%}
   .card a.more{display:inline-block;margin-top:18px;color:var(--text);text-decoration:none;font-weight:600;border-bottom:1px solid var(--c1)}
+  .btns{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+  .btn.ghost{background:transparent;color:var(--text);border:1px solid var(--line)}
+  .btn.ghost:hover{border-color:var(--c1);box-shadow:none}
+  .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px;padding:8px 0 24px}
+  .shots img{width:100%;height:auto;display:block;border-radius:14px;border:1px solid var(--line)}
+  .note{color:var(--muted);font-size:.9rem;margin-top:14px;max-width:44em}
