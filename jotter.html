@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jotter – PJI-Soft</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar"><a class="brand" href="index.html" style="text-decoration:none;color:inherit"><span>PJI</span>-Soft</a>
+  <div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en">EN</button><button type="button" data-lang="de">DE</button></div></div></header>
+<main class="wrap">
+  <a class="back" href="index.html" data-i18n="back"></a>
+  <section class="sub-hero card-theme jotter" style="--c1:#7c9cff;--c2:#4fd1c5">
+    <div class="icon" aria-hidden="true">J</div>
+    <h1>Jotter</h1>
+    <p class="lead" data-i18n="lead"></p>
+    <a class="btn disabled" href="#" data-i18n="dl"></a>
+  </section>
+  <section class="features" style="--c1:#7c9cff;--c2:#4fd1c5" data-i18n-aria="featuresLabel">
+    <article class="card"><h3 data-i18n="f1h"></h3><p data-i18n="f1p"></p></article>
+    <article class="card"><h3 data-i18n="f2h"></h3><p data-i18n="f2p"></p></article>
+    <article class="card"><h3 data-i18n="f3h"></h3><p data-i18n="f3p"></p></article>
+  </section>
+  <section class="info">
+    <h2 data-i18n="infoH"></h2>
+    <table>
+      <tr><td data-i18n="vLabel"></td><td data-i18n="vVal"></td></tr>
+      <tr><td data-i18n="pLabel"></td><td data-i18n="pVal"></td></tr>
+      <tr><td data-i18n="lLabel"></td><td data-i18n="lVal"></td></tr>
+    </table>
+  </section>
+</main>
+<footer><div class="wrap"><span>&copy; PJI-Soft</span><a href="relics/index.html">Relics from the past</a></div></footer>
+<script>
+const common=(l)=>l;
+window.T={
+ en:{back:"&larr; All projects",dl:"Download – coming soon",featuresLabel:"Features",infoH:"Details",vLabel:"Version",vVal:"To be announced",pLabel:"Platform",pVal:"To be announced",lLabel:"License",lVal:"To be announced",lead:"Fast, simple and distraction-free – Jotter captures thoughts before they disappear.",f1h:"Distraction-free",f1p:"Placeholder: short description of this feature.",f2h:"Fast",f2p:"Placeholder: short description of this feature.",f3h:"Simple",f3p:"Placeholder: short description of this feature."},
+ de:{back:"&larr; Alle Projekte",dl:"Download – bald verfügbar",featuresLabel:"Funktionen",infoH:"Details",vLabel:"Version",vVal:"Folgt",pLabel:"Plattform",pVal:"Folgt",lLabel:"Lizenz",lVal:"Folgt",lead:"Schnell, schlicht und ohne Ablenkung – Jotter hält Gedanken fest, bevor sie verschwinden.",f1h:"Ablenkungsfrei",f1p:"Platzhalter: Kurzbeschreibung dieser Funktion.",f2h:"Schnell",f2p:"Platzhalter: Kurzbeschreibung dieser Funktion.",f3h:"Schlicht",f3p:"Platzhalter: Kurzbeschreibung dieser Funktion."}
+};
+</script>
+<script src="assets/lang.js"></script>
+</body>
+</html>
