@@ -71,6 +71,7 @@
   .btn.ghost:hover{border-color:var(--c1);box-shadow:none}
   .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px;padding:8px 0 24px}
   .shots img{width:100%;height:auto;display:block;border-radius:14px;border:1px solid var(--line)}
+  .legal a{color:var(--text)}
   .note{color:var(--muted);font-size:.9rem;margin-top:14px;max-width:44em}
   .btn small{display:block;font-size:.75rem;font-weight:500;letter-spacing:.04em;opacity:.7;margin-top:2px}
   .btn.ghost{display:inline-flex;align-items:center}
