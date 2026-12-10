@@ -1,1 +1,59 @@
-<h1>PJI-Soft</h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PJI-Soft</title>
+<meta name="description" content="PJI-Soft – software projects: Jotter and MindSim.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar"><div class="brand"><span>PJI</span>-Soft</div>
+  <div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en">EN</button><button type="button" data-lang="de">DE</button></div></div></header>
+
+<main class="wrap">
+  <section class="hero">
+    <p class="eyebrow" data-i18n="eyebrow"></p>
+    <h1 data-i18n="h1"></h1>
+    <p class="lead" data-i18n="lead"></p>
+  </section>
+
+  <section class="grid" data-i18n-aria="projects">
+    <a class="card jotter" href="jotter.html" style="text-decoration:none;color:inherit;display:block">
+      <div class="head">
+        <div class="ttl">
+        <div class="icon" aria-hidden="true">J</div><h2>Jotter</h2>
+        <span class="tag" data-i18n="tag"></span></div>
+        <img class="thumb" src="assets/img/jotter.png" alt="Jotter screenshot" loading="lazy">
+      </div>
+      <p data-i18n="jotter"></p>
+      <span class="more" data-i18n="more" style="display:inline-block;margin-top:18px;font-weight:600;border-bottom:1px solid var(--c1)"></span>
+    </a>
+    <a class="card mindsim" href="mindsim.html" style="text-decoration:none;color:inherit;display:block">
+      <div class="head">
+        <div class="ttl">
+        <div class="icon" aria-hidden="true">M</div><h2>MindSim 3D</h2>
+        <span class="tag" data-i18n="tag"></span></div>
+        <img class="thumb" src="assets/img/mindsim-overview.png" alt="MindSim screenshot" loading="lazy">
+      </div>
+      <p data-i18n="mindsim"></p>
+      <span class="more" data-i18n="more" style="display:inline-block;margin-top:18px;font-weight:600;border-bottom:1px solid var(--c1)"></span>
+    </a>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; PJI-Soft</span>
+    <span class="flinks"><a href="impressum.html" data-i18n="legal"></a><a href="relics/index.html">Relics from the past</a></span>
+  </div>
+</footer>
+<script>
+window.T={
+ en:{legal:"Legal notice",eyebrow:"Software & Tools",h1:"Thoughtful software, <em>cleanly built.</em>",lead:"A small selection of current PJI-Soft projects.",tag:"Project",jotter:"Tidies your voice notes automatically: local transcription, fitting titles, clean file names.",mindsim:"A 3D simulation of a theory of life: one mind, many realities.",projects:"Projects",more:"Details &amp; download &rarr;"},
+ de:{legal:"Impressum",eyebrow:"Software & Tools",h1:"Durchdachte Software, <em>sauber umgesetzt.</em>",lead:"Eine kleine Auswahl aktueller Projekte von PJI-Soft.",tag:"Projekt",jotter:"Räumt deine Sprachnotizen automatisch auf: lokale Transkription, passende Titel, saubere Dateinamen.",mindsim:"Eine 3D-Simulation einer Lebenstheorie: ein Selbst, viele Realitäten.",projects:"Projekte",more:"Details &amp; Download &rarr;"}
+};
+</script>
+<script src="assets/lang.js"></script>
+</body>
+</html>
