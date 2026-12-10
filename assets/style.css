@@ -78,3 +78,12 @@
   .btns{align-items:center}
   .thumb{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:top center;border-radius:10px;border:1px solid var(--line);margin-bottom:24px;display:block;transition:transform .3s,border-color .3s}
   .card:hover .thumb{border-color:var(--c1);transform:scale(1.015)}
+  .head{display:flex;align-items:center;gap:16px;margin-bottom:18px}
+  .head .icon{margin-bottom:0;flex:none}
+  .head .tag{margin:4px 0 0}
+  .head .thumb{width:112px;aspect-ratio:16/10;margin:0 0 0 auto;flex:none;border-radius:8px}
+  .head{align-items:flex-start;justify-content:space-between;gap:20px}
+  .head .ttl{order:0}
+  .head{flex-wrap:nowrap}
+  .head .ttl .icon{margin-bottom:16px}
+  .head .thumb{width:46%;max-width:240px;aspect-ratio:16/10;margin:0}
