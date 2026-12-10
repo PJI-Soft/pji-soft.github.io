@@ -87,3 +87,4 @@
   .head{flex-wrap:nowrap}
   .head .ttl .icon{margin-bottom:16px}
   .head .thumb{width:46%;max-width:240px;aspect-ratio:16/10;margin:0}
+  .flinks{display:flex;gap:22px}
