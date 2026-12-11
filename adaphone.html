@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AdaPhone – PJI-Soft</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar"><a class="brand" href="index.html" style="text-decoration:none;color:inherit"><span>PJI</span>-Soft</a>
+  <div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en">EN</button><button type="button" data-lang="de">DE</button></div></div></header>
+<main class="wrap">
+  <a class="back" href="index.html" data-i18n="back"></a>
+  <section class="sub-hero" style="--c1:#4fd1c5;--c2:#b58cff">
+    <div class="icon" aria-hidden="true">A</div>
+    <h1>AdaPhone</h1>
+    <p class="lead" data-i18n="lead"></p>
+    <div class="btns">
+      <a class="btn disabled" aria-disabled="true"><span data-i18n="dl"></span><small data-i18n="dlSmall"></small></a>
+    </div>
+  </section>
+  <section class="shots"><img src="assets/img/adaphone.png" alt="AdaPhone logo" loading="lazy"></section>
+  <section class="features" style="--c1:#4fd1c5;--c2:#b58cff" data-i18n-aria="featuresLabel">
+    <article class="card"><h3 data-i18n="f1h"></h3><p data-i18n="f1p"></p></article>
+    <article class="card"><h3 data-i18n="f2h"></h3><p data-i18n="f2p"></p></article>
+    <article class="card"><h3 data-i18n="f3h"></h3><p data-i18n="f3p"></p></article>
+    <article class="card"><h3 data-i18n="f4h"></h3><p data-i18n="f4p"></p></article>
+    <article class="card"><h3 data-i18n="f5h"></h3><p data-i18n="f5p"></p></article>
+    <article class="card"><h3 data-i18n="f6h"></h3><p data-i18n="f6p"></p></article>
+  </section>
+  <section class="info">
+    <h2 data-i18n="infoH"></h2>
+    <table>
+      <tr><td data-i18n="pLabel"></td><td data-i18n="pVal"></td></tr>
+      <tr><td data-i18n="rLabel"></td><td data-i18n="rVal"></td></tr>
+      <tr><td data-i18n="vLabel"></td><td data-i18n="vVal"></td></tr>
+    </table>
+  </section>
+  <p class="note disc" data-i18n="disc" style="margin:-40px 0 56px"></p>
+</main>
+<footer><div class="wrap"><span>&copy; PJI-Soft</span><a href="impressum.html" data-i18n="legal"></a></div></footer>
+<script>
+window.T={
+ en:{legal:"Legal notice",back:"&larr; All projects",featuresLabel:"Features",infoH:"Details",vLabel:"Version",pLabel:"Platform",lLabel:"License",disc:"Automated calls are subject to legal requirements. AdaPhone is intended for personal errands and for answering your own calls.",lead:"An AI phone assistant for your FRITZ!Box: it answers calls and makes calls with a task you describe in plain words, fully automatically.",dl:"Download coming soon",dlSmall:"Windows x64",pVal:"Windows 10 (2004) or Windows 11, x64",rLabel:"Requires",rVal:"FRITZ!Box with telephony (FRITZ!OS 7 or later) and an OpenAI API key with access to the realtime models",vVal:"Not yet released",f1h:"Natural conversations",f1p:"Real-time speech-to-speech through the OpenAI Realtime API. The other party can interrupt at any time.",f2h:"Inbound and outbound",f2p:"Answer your calls as an assistant, or call with a task like “Book a table for four on Friday at 7 pm”. Each direction is configured on its own.",f3h:"Live transcript",f3p:"Follow the call as it happens, give the AI new instructions or hang up from the app.",f4h:"Summary and history",f4p:"Every call gets an automatic summary with outcome, key points, action items and call-back number. Searchable history with Markdown export.",f5h:"Costs under control",f5p:"Cost overview per call, day and model, with a monthly budget.",f6h:"Private by design",f6p:"Credentials are encrypted with Windows DPAPI, no audio is stored, and call content is deleted after a retention period. Block and allow lists included."},
+ de:{legal:"Impressum",back:"&larr; Alle Projekte",featuresLabel:"Funktionen",infoH:"Details",vLabel:"Version",pLabel:"Plattform",lLabel:"Lizenz",disc:"Automatisierte Anrufe unterliegen gesetzlichen Vorgaben. AdaPhone ist für private Erledigungen und die Annahme eigener Anrufe gedacht.",lead:"Ein KI-Telefonassistent für deine FRITZ!Box: nimmt Anrufe an und telefoniert mit einer Aufgabe, die du in eigenen Worten beschreibst, vollautomatisch.",dl:"Download folgt",dlSmall:"Windows x64",pVal:"Windows 10 (2004) oder Windows 11, x64",rLabel:"Voraussetzungen",rVal:"FRITZ!Box mit Telefonie (FRITZ!OS 7 oder neuer) und OpenAI-API-Schlüssel mit Zugriff auf die Realtime-Modelle",vVal:"Noch nicht veröffentlicht",f1h:"Natürliche Gespräche",f1p:"Sprache-zu-Sprache in Echtzeit über die OpenAI Realtime API. Das Gegenüber kann jederzeit unterbrechen.",f2h:"Eingehend und ausgehend",f2p:"Nimm Anrufe als Assistent an oder ruf mit einer Aufgabe an, etwa „Tisch für vier am Freitag um 19 Uhr reservieren“. Jede Richtung wird separat eingestellt.",f3h:"Live-Transkript",f3p:"Verfolge das Gespräch live, gib der KI neue Anweisungen oder lege aus der App auf.",f4h:"Zusammenfassung und Verlauf",f4p:"Jeder Anruf bekommt eine automatische Zusammenfassung mit Ergebnis, Kernpunkten, Aufgaben und Rückrufnummer. Durchsuchbarer Verlauf mit Markdown-Export.",f5h:"Kosten im Blick",f5p:"Kostenübersicht pro Anruf, Tag und Modell, mit Monatsbudget.",f6h:"Datenschutz von Anfang an",f6p:"Zugangsdaten sind per Windows DPAPI verschlüsselt, es wird kein Audio gespeichert, Gesprächsinhalte werden nach einer Frist gelöscht. Sperr- und Erlaubnislisten inklusive."}
+};
+</script>
+<script src="assets/lang.js"></script>
+</body>
+</html>

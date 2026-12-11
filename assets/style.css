@@ -27,7 +27,7 @@
   h1{font-size:clamp(2.4rem,6vw,4.2rem);line-height:1.08;letter-spacing:-.02em;font-weight:700;max-width:14em}
   h1 em{font-style:normal;background:linear-gradient(90deg,var(--a1),var(--a2));-webkit-background-clip:text;background-clip:text;color:transparent}
   .lead{margin-top:22px;color:var(--muted);font-size:1.125rem;max-width:36em}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;padding-bottom:72px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:24px;padding-bottom:72px}
   .card{
     position:relative;background:linear-gradient(180deg,var(--surface),#0f1218);
     border:1px solid var(--line);border-radius:18px;padding:34px 32px 30px;
@@ -37,6 +37,8 @@
   .card:hover{transform:translateY(-4px);border-color:#313849;box-shadow:0 24px 60px -24px rgba(0,0,0,.7)}
   .card.jotter{--c1:var(--a1);--c2:var(--a3)}
   .card.mindsim{--c1:var(--a2);--c2:var(--a1)}
+  .card.adaphone{--c1:var(--a3);--c2:var(--a2)}
+  .card.rubikstrans{--c1:#ffb86b;--c2:var(--a2)}
   .icon{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;margin-bottom:22px;
     background:linear-gradient(135deg,var(--c1),var(--c2));color:#0b0d12;font-weight:800;font-size:1.25rem}
   .card h2{font-size:1.6rem;letter-spacing:-.01em}
