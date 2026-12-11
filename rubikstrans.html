@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RubiksTrans – PJI-Soft</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar"><a class="brand" href="index.html" style="text-decoration:none;color:inherit"><span>PJI</span>-Soft</a>
+  <div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en">EN</button><button type="button" data-lang="de">DE</button></div></div></header>
+<main class="wrap">
+  <a class="back" href="index.html" data-i18n="back"></a>
+  <section class="sub-hero" style="--c1:#ffb86b;--c2:#b58cff">
+    <div class="icon" aria-hidden="true">R</div>
+    <h1>RubiksTrans</h1>
+    <p class="lead" data-i18n="lead"></p>
+    <div class="btns">
+      <a class="btn" href="https://github.com/Zytrel/RubiksTrans/releases/download/v1.0.0-Alpha1/RubiksTrans-Setup-v1.0.0-Alpha1-Release.exe" ><span data-i18n="dl"></span><small>Win x64 · v1.0.0-Alpha1</small></a>
+      <a class="btn ghost" href="https://github.com/Zytrel/RubiksTrans" data-i18n="src"></a>
+    </div>
+  </section>
+  <section class="shots"><img src="assets/img/rubikstrans-3x3.png" alt="RubiksTrans solving a 3x3 cube" loading="lazy"><img src="assets/img/rubikstrans-4x4.png" alt="RubiksTrans 4x4 reduction solution" loading="lazy"></section>
+  <section class="features" style="--c1:#ffb86b;--c2:#b58cff" data-i18n-aria="featuresLabel">
+    <article class="card"><h3 data-i18n="f1h"></h3><p data-i18n="f1p"></p></article>
+    <article class="card"><h3 data-i18n="f2h"></h3><p data-i18n="f2p"></p></article>
+    <article class="card"><h3 data-i18n="f3h"></h3><p data-i18n="f3p"></p></article>
+    <article class="card"><h3 data-i18n="f4h"></h3><p data-i18n="f4p"></p></article>
+    <article class="card"><h3 data-i18n="f5h"></h3><p data-i18n="f5p"></p></article>
+    <article class="card"><h3 data-i18n="f6h"></h3><p data-i18n="f6p"></p></article>
+  </section>
+  <section class="info">
+    <h2 data-i18n="infoH"></h2>
+    <table>
+      <tr><td data-i18n="vLabel"></td><td>1.0.0-Alpha1</td></tr>
+      <tr><td data-i18n="pLabel"></td><td data-i18n="pVal"></td></tr>
+      <tr><td data-i18n="lLabel"></td><td data-i18n="lVal"></td></tr>
+    </table>
+  </section>
+  <p class="note disc" data-i18n="disc" style="margin:-40px 0 56px"></p>
+</main>
+<footer><div class="wrap"><span>&copy; PJI-Soft</span><a href="impressum.html" data-i18n="legal"></a></div></footer>
+<script>
+window.T={
+ en:{legal:"Legal notice",back:"&larr; All projects",featuresLabel:"Features",infoH:"Details",vLabel:"Version",pLabel:"Platform",lLabel:"License",disc:"Alpha software: provided free of charge, as is, without warranty. Use at your own risk. The installer is not signed, so Windows SmartScreen may show a warning.",src:"View on GitHub",lead:"Find the shortest path between any two Rubik's Cube configurations, on 3x3 and 4x4.",dl:"Download installer",pVal:"Windows 10 (2004) or newer, x64. No .NET runtime needed.",lVal:"GPL-3.0-or-later",f1h:"Any start, any target",f1p:"Both cubes are editable in 3D. The target does not have to be the solved cube.",f2h:"3x3 solver",f2p:"A fast first answer from a two-phase solver, then an exact search that tells you when the solution is proven optimal.",f3h:"4x4 reduction solver",f3p:"Centers, wing pairing and parity, then a 3x3 solve. Typically a few seconds.",f4h:"Animated step-through",f4p:"Click any step to watch the cube turn to that point, including slice and wide turns.",f5h:"Webcam scan",f5p:"Scan a real cube face by face, with auto-capture and per-sticker correction. Frames are processed locally.",f6h:"Validation first",f6p:"Impossible cubes (flipped edges, twisted corners, wrong colors) are reported instead of searched."},
+ de:{legal:"Impressum",back:"&larr; Alle Projekte",featuresLabel:"Funktionen",infoH:"Details",vLabel:"Version",pLabel:"Plattform",lLabel:"Lizenz",disc:"Alpha-Software: unentgeltlich, ohne Gewähr, Nutzung auf eigene Gefahr. Der Installer ist nicht signiert, daher kann Windows SmartScreen eine Warnung zeigen.",src:"Auf GitHub ansehen",lead:"Findet den kürzesten Weg zwischen zwei beliebigen Zauberwürfel-Zuständen, auf 3x3 und 4x4.",dl:"Installer herunterladen",pVal:"Windows 10 (2004) oder neuer, x64. Keine .NET-Runtime nötig.",lVal:"GPL-3.0-or-later",f1h:"Beliebiger Start, beliebiges Ziel",f1p:"Beide Würfel sind in 3D editierbar. Das Ziel muss nicht der gelöste Würfel sein.",f2h:"3x3-Solver",f2p:"Schnelle erste Lösung per Two-Phase-Verfahren, danach eine exakte Suche, die meldet, wenn die Lösung nachweislich optimal ist.",f3h:"4x4-Reduktionslöser",f3p:"Zentren, Kantenpaare und Parität, danach ein 3x3-Solve. Meist wenige Sekunden.",f4h:"Animiertes Durchspielen",f4p:"Ein Klick auf einen Schritt animiert den Würfel bis dorthin, auch mit Slice- und Doppellagen-Drehungen.",f5h:"Webcam-Scan",f5p:"Einen echten Würfel Seite für Seite einscannen, mit Auto-Aufnahme und Korrektur einzelner Felder. Die Bilder werden lokal verarbeitet.",f6h:"Erst prüfen",f6p:"Unmögliche Würfel (gedrehte Kanten oder Ecken, falsche Farben) werden gemeldet, statt durchsucht."}
+};
+</script>
+<script src="assets/lang.js"></script>
+</body>
+</html>
