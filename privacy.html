@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jotter – Privacy Policy / Datenschutzerklärung</title>
+<style>
+body{font-family:system-ui,Segoe UI,Roboto,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem;line-height:1.6;color:#222}
+h1,h2{line-height:1.25} h2{margin-top:1.8rem} hr{margin:3rem 0;border:0;border-top:1px solid #ccc}
+code{background:#f1f1f1;padding:0 .25em;border-radius:3px}
+@media(prefers-color-scheme:dark){body{background:#161616;color:#ddd}code{background:#2a2a2a}a{color:#8ab4f8}}
+</style>
+</head>
+<body>
+<p><a href="#de">Deutsch ↓</a> · <a href="./">Jotter</a></p>
+
+<h1 id="en">Jotter – Privacy Policy</h1>
+<p>Last updated: 21 December 2026</p>
+<p>Jotter is a free, open-source voice-note app for Windows, Android and Wear OS (<a href="https://github.com/Zytrel/Jotter">github.com/Zytrel/Jotter</a>). <strong>The developer does not operate any server for Jotter and receives none of your data.</strong> There is no account, no analytics, no tracking and no advertising.</p>
+
+<h2>Where your data lives</h2>
+<p>Recordings, transcripts, titles and settings are stored on your own device, in the folder you choose. If you enable Google Drive sync, copies are also stored in your own Google Drive.</p>
+
+<h2>Google Drive (optional)</h2>
+<p>If you sign in with Google, Jotter requests only the scope <code>https://www.googleapis.com/auth/drive.file</code>. With it, Jotter can access only the files and folders it created itself, in a folder named “Jotter”. It cannot see your other Drive files. Jotter does not read your name, e-mail address or contacts. Sign-in tokens are stored only on your device. Jotter talks directly from your device to Google; nothing passes through the developer. You can disconnect in the app settings or revoke access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Jotter’s use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy#limited-use">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+<h2>Cloud transcription and titles (optional, off by default)</h2>
+<p>By default, speech recognition and title generation run locally on your device. If you turn on a cloud service in the settings and enter your own API key, Jotter sends the audio (for transcription) or the transcript text (for titles) directly from your device to the provider you chose: OpenAI, Groq, Google Gemini, Deepgram, AssemblyAI, Anthropic (titles only), or a custom endpoint you enter. Data is sent only while this is enabled. The provider’s own privacy policy applies to that data. The developer never sees it.</p>
+
+<h2>Other network connections</h2>
+<ul>
+<li><strong>Update check:</strong> Jotter on Windows asks the public GitHub API for the latest release of the Jotter repository. No personal data is sent beyond what any web request involves (e.g. IP address).</li>
+<li><strong>Model downloads:</strong> if you use local transcription or title models, they are downloaded once from Hugging Face.</li>
+</ul>
+
+<h2>Wear OS</h2>
+<p>The watch app records audio and transfers it directly to the Jotter app on your paired phone via the Google Wearable Data Layer. It does not transcribe and does not contact the internet itself.</p>
+
+<h2>API keys and permissions</h2>
+<p>API keys are stored only on your device, encrypted: with Windows DPAPI on Windows and the Android Keystore on Android. The Android app asks for microphone access (to record), notifications, and network access (for the optional features above).</p>
+
+<h2>Deleting data</h2>
+<p>You can delete recordings and transcripts at any time in the app or in your folder or Google Drive. Because the developer holds no data, there is nothing to delete on the developer’s side.</p>
+
+<h2>Children</h2>
+<p>Jotter does not collect data and is not directed at children.</p>
+
+<h2>Contact</h2>
+<p>Questions or changes to this policy: <a href="https://github.com/Zytrel/Jotter/issues">github.com/Zytrel/Jotter/issues</a>.</p>
+
+<hr>
+
+<h1 id="de">Jotter – Datenschutzerklärung</h1>
+<p>Stand: 21. Dezember 2026</p>
+<p>Jotter ist eine kostenlose Open-Source-App für Sprachnotizen (Windows, Android, Wear OS; <a href="https://github.com/Zytrel/Jotter">github.com/Zytrel/Jotter</a>). <strong>Der Entwickler betreibt keinen Server für Jotter und erhält keine deiner Daten.</strong> Es gibt kein Konto, keine Analyse, kein Tracking und keine Werbung.</p>
+
+<h2>Wo deine Daten liegen</h2>
+<p>Aufnahmen, Transkripte, Titel und Einstellungen liegen auf deinem eigenen Gerät, in dem Ordner, den du wählst. Wenn du die Google-Drive-Synchronisierung aktivierst, liegen Kopien zusätzlich in deinem eigenen Google Drive.</p>
+
+<h2>Google Drive (optional)</h2>
+<p>Wenn du dich mit Google anmeldest, fordert Jotter nur den Zugriffsbereich <code>https://www.googleapis.com/auth/drive.file</code> an. Damit kann Jotter nur auf Dateien und Ordner zugreifen, die es selbst angelegt hat, in einem Ordner namens „Jotter“. Deine übrigen Drive-Dateien sieht Jotter nicht. Name, E-Mail-Adresse oder Kontakte liest Jotter nicht. Anmelde-Tokens werden nur auf deinem Gerät gespeichert. Jotter kommuniziert direkt von deinem Gerät mit Google; nichts läuft über den Entwickler. Du kannst die Verbindung in den App-Einstellungen trennen oder den Zugriff unter <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> widerrufen. Jotters Nutzung von Informationen aus Google-APIs entspricht der <a href="https://developers.google.com/terms/api-services-user-data-policy#limited-use">Google API Services User Data Policy</a>, einschließlich der Limited-Use-Anforderungen.</p>
+
+<h2>Cloud-Transkription und Titel (optional, standardmäßig aus)</h2>
+<p>Standardmäßig laufen Spracherkennung und Titelerzeugung lokal auf deinem Gerät. Wenn du in den Einstellungen einen Cloud-Dienst einschaltest und deinen eigenen API-Schlüssel einträgst, sendet Jotter das Audio (für die Transkription) bzw. den Transkripttext (für Titel) direkt von deinem Gerät an den gewählten Anbieter: OpenAI, Groq, Google Gemini, Deepgram, AssemblyAI, Anthropic (nur Titel) oder einen eigenen Endpunkt. Daten werden nur gesendet, solange das aktiviert ist. Für diese Daten gilt die Datenschutzerklärung des Anbieters. Der Entwickler sieht sie nie.</p>
+
+<h2>Weitere Netzwerkverbindungen</h2>
+<ul>
+<li><strong>Update-Prüfung:</strong> Jotter unter Windows fragt die öffentliche GitHub-API nach dem neuesten Release des Jotter-Repositorys. Außer dem, was bei jeder Webanfrage anfällt (z. B. IP-Adresse), werden keine personenbezogenen Daten gesendet.</li>
+<li><strong>Modell-Downloads:</strong> Nutzt du lokale Transkriptions- oder Titelmodelle, werden sie einmalig von Hugging Face heruntergeladen.</li>
+</ul>
+
+<h2>Wear OS</h2>
+<p>Die Uhr-App nimmt Audio auf und überträgt es über die Google Wearable Data Layer direkt an die Jotter-App auf deinem gekoppelten Handy. Sie transkribiert nicht und greift selbst nicht aufs Internet zu.</p>
+
+<h2>API-Schlüssel und Berechtigungen</h2>
+<p>API-Schlüssel werden nur auf deinem Gerät verschlüsselt gespeichert: unter Windows mit DPAPI, unter Android mit dem Android Keystore. Die Android-App fragt nach Mikrofonzugriff (Aufnahme), Benachrichtigungen und Netzwerkzugriff (für die oben genannten optionalen Funktionen).</p>
+
+<h2>Daten löschen</h2>
+<p>Du kannst Aufnahmen und Transkripte jederzeit in der App, in deinem Ordner oder in Google Drive löschen. Da der Entwickler keine Daten speichert, gibt es dort nichts zu löschen.</p>
+
+<h2>Kinder</h2>
+<p>Jotter erhebt keine Daten und richtet sich nicht an Kinder.</p>
+
+<h2>Kontakt</h2>
+<p>Fragen oder Änderungen an dieser Erklärung: <a href="https://github.com/Zytrel/Jotter/issues">github.com/Zytrel/Jotter/issues</a>.</p>
+</body>
+</html>
