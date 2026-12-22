@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jotter Release Notes – PJI-Soft</title>
+<link rel="stylesheet" href="../assets/style.css?v=4">
+<style>
+.rn{padding:8px 0 72px;max-width:760px}
+.rn h1{margin:18px 0 6px}
+.rn h2{font-size:1.25rem;margin:34px 0 10px}
+.rn ul{margin:0;padding-left:1.2em;color:var(--muted)}
+.rn li{margin:6px 0}
+</style>
+</head>
+<body>
+<header><div class="wrap bar"><a class="brand" href="../" style="text-decoration:none;color:inherit"><span>PJI</span>-Soft</a>
+  <div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en">EN</button><button type="button" data-lang="de">DE</button></div></div></header>
+<main class="wrap">
+  <a class="back" href="./" data-i18n="back"></a>
+  <section class="rn">
+    <h1 data-i18n="title"></h1>
+    <p class="note" data-i18n="intro"></p>
+    <div class="l-en">
+<h2>1.1.3-Alpha2 (2026-12-21)</h2>
+<ul>
+<li>Windows: choose the release channel (Release, Beta or Alpha) instead of the alpha switch.</li>
+<li>Windows: no more crash after answering the Google Drive sign-in notice.</li>
+<li>Windows: switches slide softly instead of jumping.</li>
+<li>Watch: the tile looks like the app: same background, button and lettering.</li>
+<li>Watch: starting from the tile shows no splash icon and fades in softly.</li>
+<li>Watch: a running recording shows the Jotter feather on the watch face instead of a second microphone.</li>
+<li>Watch: the menu is centred and appears complete at once.</li>
+<li>Watch: switching on auto sync sends waiting recordings right away.</li>
+<li>Watch: no more false &quot;Same app version?&quot; warning while sending.</li>
+<li>Windows and Android: &quot;Trim silence&quot; also cuts a recording that was stopped late.</li>
+<li>Android: the note&#x27;s Play button is a gold disc like the record button.</li>
+<li>Android: &quot;Recording…&quot; is centred under the time.</li>
+<li>Windows and Android: the &quot;Installed&quot; badge in the release notes is aligned.</li>
+<li>Android: the note list shows “Working …” while loading instead of wrongly reporting an empty folder.</li>
+<li>Windows and Android: recordings with only background noise are no longer kept as &quot;Thank you&quot;.</li>
+<li>Windows and Android: Google Drive sync keeps edits made while a file is being downloaded or was deleted on Drive.</li>
+</ul>
+<h2>1.1.3-Alpha1 (2026-12-21)</h2>
+<ul>
+<li>Android: recordings from the watch are processed in the background, even when the app is closed.</li>
+<li>Android: De-click, Normalize, Trim and Restore as on Windows (off by default).</li>
+<li>Android: new &quot;Mic preset&quot; and &quot;Sound quality&quot; settings.</li>
+<li>Windows and Android: originals can also be kept on Google Drive and restored on other devices.</li>
+<li>Windows and Android: &quot;Yesterday&quot; group in the note list, About page and release notes.</li>
+<li>Windows and Android: new animations for buttons, status and audio editing.</li>
+<li>Windows: a click on the folder symbol or path opens the audio folder.</li>
+<li>Windows: new recordings are detected while Jotter is in the tray, and Google Drive syncs without &quot;Auto-transcribe&quot;.</li>
+<li>Windows: an expired Google sign-in is now shown.</li>
+<li>Windows and Android: the search finds words in any order and ignores accents.</li>
+<li>Windows and Android: faster syncing and De-click; less CPU use in the background on Windows.</li>
+<li>Windows and Android: many sync fixes, so that renaming or editing on two devices no longer loses or duplicates notes.</li>
+<li>Windows and Android: &quot;Trim silence&quot; no longer cuts off quiet or short words.</li>
+<li>Wear OS: the menu scrolls, opens reliably and says why notes are still waiting; swiping right goes back.</li>
+</ul>
+<h2>1.1.2-Alpha1 (2026-12-21)</h2>
+<ul>
+<li>New look on all platforms: graphite and gold, Newsreader typeface for titles and transcripts.</li>
+<li>Windows: notes grouped by Today, This week, This month, This year and Older; title editable above the transcript.</li>
+<li>Windows: player with waveform coloured by loudness, ±5 seconds and playback speed.</li>
+<li>Windows: settings open as a sheet on the right side of the window; switches instead of check boxes.</li>
+<li>Windows: &quot;Trim silence&quot; option next to &quot;Normalize volume&quot;.</li>
+<li>Android: one list with a gold record button, its own recording screen and a note screen with waveform player.</li>
+<li>Android: Transcription Cloud Service page with a main switch and model lists from the provider.</li>
+<li>New file name format without &quot;h&quot;: &quot;2026-12-05 1404 - Title&quot;. Older names are still read.</li>
+<li>Audio actions stay visible; originals can be restored locally; edit status syncs through Google Drive.</li>
+</ul>
+<h2>1.0.1-Alpha1 (2026-12-20)</h2>
+<ul>
+<li>Google Drive sync on Windows and Android with &quot;Sign in with Google&quot;, in both directions.</li>
+<li>Read and unread dots sync between devices through Google Drive.</li>
+<li>Windows: cloud icon (pulses while syncing, red when sync fails) and a refresh button.</li>
+<li>Windows: files deleted on Drive go to the Recycle Bin here when unchanged.</li>
+<li>Windows: themed delete question and close question, both with &quot;Don&#x27;t ask again&quot;.</li>
+<li>Windows: search box above the note list.</li>
+<li>Android: redesigned list, player and settings; pull-to-refresh.</li>
+<li>Android: calls and notifications fully muted while recording (optional).</li>
+<li>Wear OS: redesigned app and tile.</li>
+<li>New feather app icon.</li>
+</ul>
+<h2>1.0.0-Alpha3 (2026-12-11)</h2>
+<ul>
+<li>Windows: edit a title directly in the list.</li>
+<li>Windows: daily update check with its own Updates settings page, alpha or stable channel, optional automatic updates.</li>
+<li>Windows: less flicker when the main window opens.</li>
+<li>Fixes for Google Drive folders that sync files in while Jotter runs.</li>
+<li>Updated default OpenAI models.</li>
+</ul>
+<h2>1.0.0-Alpha2 (2026-12-08)</h2>
+<ul>
+<li>Android app and Wear OS app (record on the watch, send to the phone).</li>
+<li>Windows: model manager, status lights for CPU, GPU and cloud, unread dots in the list.</li>
+<li>Windows: optional backup of originals with an automatic clean-up period.</li>
+<li>Windows: deleted notes go to the Recycle Bin.</li>
+<li>Re-transcribe also updates the title.</li>
+<li>Groq transcripts keep their capital letters.</li>
+</ul>
+<h2>1.0.0-Alpha1 (2026-12-06)</h2>
+<ul>
+<li>First public alpha for Windows.</li>
+<li>Transcribes voice recordings locally with Whisper (GPU when available) or with a cloud provider (Groq, OpenAI and others).</li>
+<li>Names each recording by date, time and a short title, keeps the transcript next to it, normalizes the volume and removes recordings without speech.</li>
+<li>English and German interface, light, dark and system theme, tray mode, start with Windows.</li>
+</ul>
+    </div>
+    <div class="l-de">
+<h2>1.1.3-Alpha2 (2026-12-21)</h2>
+<ul>
+<li>Windows: Release-Kanal wählbar (Release, Beta oder Alpha) statt des Alpha-Schalters.</li>
+<li>Windows: Kein Absturz mehr nach dem Hinweis zur Google-Drive-Anmeldung.</li>
+<li>Windows: Schalter gleiten weich, statt zu springen.</li>
+<li>Uhr: Die Kachel sieht aus wie die App: gleicher Hintergrund, Knopf und Schrift.</li>
+<li>Uhr: Der Start über die Kachel zeigt kein Splash-Symbol und blendet weich ein.</li>
+<li>Uhr: Eine laufende Aufnahme zeigt auf dem Zifferblatt die Jotter-Feder statt eines zweiten Mikrofons.</li>
+<li>Uhr: Das Menü ist zentriert und erscheint sofort vollständig.</li>
+<li>Uhr: Beim Einschalten von „Automatisch senden“ gehen wartende Aufnahmen sofort raus.</li>
+<li>Uhr: Keine falsche Versionswarnung mehr beim Senden.</li>
+<li>Windows und Android: „Stille kürzen“ schneidet auch eine spät gestoppte Aufnahme.</li>
+<li>Android: Die Wiedergabetaste einer Notiz ist eine goldene Scheibe wie die Aufnahmetaste.</li>
+<li>Android: „Aufnahme läuft…“ steht mittig unter der Zeit.</li>
+<li>Windows und Android: Die Marke „Installiert“ in den Release Notes sitzt jetzt richtig.</li>
+<li>Android: Die Notizliste zeigt beim Laden „Wird geladen …“ statt fälschlich einen leeren Ordner zu melden.</li>
+<li>Windows und Android: Aufnahmen mit nur Hintergrundrauschen bleiben nicht mehr als „Thank you“ stehen.</li>
+<li>Windows und Android: Der Google-Drive-Abgleich bewahrt Änderungen, wenn eine Datei gerade geladen wird oder auf Drive gelöscht wurde.</li>
+</ul>
+<h2>1.1.3-Alpha1 (2026-12-21)</h2>
+<ul>
+<li>Android: Aufnahmen von der Uhr werden im Hintergrund verarbeitet, auch bei geschlossener App.</li>
+<li>Android: Klicks filtern, Normalisieren, Kürzen und Wiederherstellen wie unter Windows (standardmäßig aus).</li>
+<li>Android: neue Einstellungen „Mikrofon-Preset“ und „Klangqualität“.</li>
+<li>Windows und Android: Originale lassen sich auch in Google Drive behalten und auf anderen Geräten wiederherstellen.</li>
+<li>Windows und Android: Gruppe „Gestern“ in der Notizliste, About-Seite und Release Notes.</li>
+<li>Windows und Android: neue Animationen für Tasten, Status und Audio-Bearbeitung.</li>
+<li>Windows: Ein Klick auf Ordnersymbol oder Pfad öffnet den Audio-Ordner.</li>
+<li>Windows: Neue Aufnahmen werden auch im Tray erkannt, und Google Drive gleicht auch ohne „Auto-Transkription“ ab.</li>
+<li>Windows: Eine abgelaufene Google-Anmeldung wird jetzt angezeigt.</li>
+<li>Windows und Android: Die Suche findet Wörter in beliebiger Reihenfolge und ignoriert Akzente.</li>
+<li>Windows und Android: schnellerer Abgleich und schnelleres Entklicken; weniger CPU-Last im Hintergrund unter Windows.</li>
+<li>Windows und Android: viele Abgleich-Korrekturen, damit beim Umbenennen oder Bearbeiten auf zwei Geräten nichts mehr verloren geht oder doppelt erscheint.</li>
+<li>Windows und Android: „Stille kürzen“ schneidet keine leisen oder kurzen Wörter mehr ab.</li>
+<li>Wear OS: Das Menü lässt sich scrollen, öffnet zuverlässig und zeigt, warum Notizen warten; Wischen nach rechts geht zurück.</li>
+</ul>
+<h2>1.1.2-Alpha1 (2026-12-21)</h2>
+<ul>
+<li>Neues Aussehen auf allen Plattformen: Graphit und Gold, Schrift Newsreader für Titel und Transkripte.</li>
+<li>Windows: Notizen gruppiert nach Heute, Diese Woche, Dieser Monat, Dieses Jahr und Älter; Titel über dem Transkript editierbar.</li>
+<li>Windows: Player mit Wellenform, nach Lautstärke gefärbt, ±5 Sekunden und Wiedergabetempo.</li>
+<li>Windows: Einstellungen öffnen sich als Blatt am rechten Fensterrand; Schalter statt Kontrollkästchen.</li>
+<li>Windows: Option „Stille kürzen“ neben „Lautstärke normalisieren“.</li>
+<li>Android: eine Liste mit goldenem Aufnahmeknopf, eigener Aufnahme-Bildschirm und Notiz-Bildschirm mit Wellenform-Player.</li>
+<li>Android: Seite „Transcription Cloud Service“ mit Hauptschalter und Modell-Listen vom Anbieter.</li>
+<li>Neues Dateinamenformat ohne „h“: „2026-12-05 1404 - Titel“. Ältere Namen werden weiter gelesen.</li>
+<li>Audio-Aktionen bleiben sichtbar; Originale lassen sich lokal wiederherstellen; der Bearbeitungsstatus wird über Google Drive abgeglichen.</li>
+</ul>
+<h2>1.0.1-Alpha1 (2026-12-20)</h2>
+<ul>
+<li>Google-Drive-Abgleich unter Windows und Android mit „Mit Google anmelden“, in beide Richtungen.</li>
+<li>Gelesen- und Ungelesen-Punkte werden über Google Drive zwischen den Geräten abgeglichen.</li>
+<li>Windows: Wolken-Symbol (pulsiert beim Abgleich, rot bei Fehlern) und ein Aktualisieren-Knopf.</li>
+<li>Windows: In Drive gelöschte Dateien landen hier im Papierkorb, wenn sie unverändert sind.</li>
+<li>Windows: Lösch- und Schließen-Frage im Jotter-Design, beide mit „Nicht mehr fragen“.</li>
+<li>Windows: Suchfeld über der Notizliste.</li>
+<li>Android: Liste, Player und Einstellungen neu gestaltet; Ziehen zum Aktualisieren.</li>
+<li>Android: Anrufe und Benachrichtigungen während der Aufnahme komplett stumm (optional).</li>
+<li>Wear OS: App und Kachel neu gestaltet.</li>
+<li>Neues App-Symbol mit Feder.</li>
+</ul>
+<h2>1.0.0-Alpha3 (2026-12-11)</h2>
+<ul>
+<li>Windows: Titel direkt in der Liste bearbeiten.</li>
+<li>Windows: tägliche Update-Prüfung mit eigener Einstellungsseite „Updates“, Alpha- oder Stable-Kanal, optional automatische Updates.</li>
+<li>Windows: weniger Flackern beim Öffnen des Hauptfensters.</li>
+<li>Korrekturen für Google-Drive-Ordner, die Dateien nachsynchronisieren, während Jotter läuft.</li>
+<li>Aktualisierte OpenAI-Standardmodelle.</li>
+</ul>
+<h2>1.0.0-Alpha2 (2026-12-08)</h2>
+<ul>
+<li>Android-App und Wear-OS-App (auf der Uhr aufnehmen, ans Handy senden).</li>
+<li>Windows: Modell-Manager, Statuslichter für CPU, GPU und Cloud, Ungelesen-Punkte in der Liste.</li>
+<li>Windows: optionale Sicherung der Originale mit automatischer Aufräumfrist.</li>
+<li>Windows: Gelöschte Notizen landen im Papierkorb.</li>
+<li>Retranskribieren aktualisiert auch den Titel.</li>
+<li>Groq-Transkripte behalten ihre Großbuchstaben.</li>
+</ul>
+<h2>1.0.0-Alpha1 (2026-12-06)</h2>
+<ul>
+<li>Erste öffentliche Alpha für Windows.</li>
+<li>Transkribiert Sprachaufnahmen lokal mit Whisper (mit GPU, wenn vorhanden) oder über einen Cloud-Anbieter (Groq, OpenAI und andere).</li>
+<li>Benennt jede Aufnahme nach Datum, Uhrzeit und einem kurzen Titel, legt das Transkript daneben, normalisiert die Lautstärke und entfernt Aufnahmen ohne Sprache.</li>
+<li>Oberfläche auf Englisch und Deutsch, helles, dunkles und System-Design, Tray-Modus, Start mit Windows.</li>
+</ul>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap"><span>&copy; PJI-Soft</span><a href="../impressum.html" data-i18n="legal"></a></div></footer>
+<script>
+window.T={
+ en:{legal:"Legal notice",back:"&larr; Jotter",title:"Jotter release notes",intro:"Notable changes, newest first. Also shown in the app under Settings &gt; Release Notes."},
+ de:{legal:"Impressum",back:"&larr; Jotter",title:"Jotter Release Notes",intro:"Wichtige Änderungen, neueste zuerst. Auch in der App unter Einstellungen &gt; Release Notes zu finden."}
+};
+</script>
+<script src="../assets/lang.js?v=2"></script>
+</body>
+</html>
