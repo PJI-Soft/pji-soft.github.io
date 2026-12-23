@@ -5,6 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jotter – PJI-Soft</title>
 <link rel="stylesheet" href="../assets/style.css?v=4">
+<style>
+.features{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.news{padding:16px 0 8px}
+.news h2,.featH{font-size:1.4rem;margin-bottom:14px}
+.news ul{margin:0;padding-left:1.2em;color:var(--muted);columns:2 340px;column-gap:40px}
+.news li{margin:0 0 8px;break-inside:avoid}
+.news p{margin:12px 0 0}
+.news a{color:var(--text)}
+.featH{padding-top:28px;margin-bottom:0}
+</style>
 </head>
 <body>
 <header><div class="wrap bar"><a class="brand" href="../" style="text-decoration:none;color:inherit"><span>PJI</span>-Soft</a>
@@ -16,12 +26,25 @@
     <h1>Jotter</h1>
     <p class="lead" data-i18n="lead"></p>
     <div class="btns">
-      <a class="btn" href="https://github.com/Zytrel/Jotter/releases/download/v1.1.3-Alpha2/Jotter-Setup-v1.1.3-Alpha2-Release.exe" ><span data-i18n="dl"></span><small>Win x64 · v1.1.3-Alpha2</small></a>
+      <a class="btn" href="https://github.com/Zytrel/Jotter/releases/download/v1.1.4-Alpha1/Jotter-Setup-v1.1.4-Alpha1-Release.exe" ><span data-i18n="dl"></span><small>Win x64 · v1.1.4-Alpha1</small></a>
       <a class="btn ghost" href="release-notes.html" data-i18n="rn"></a>
       <a class="btn ghost" href="https://github.com/Zytrel/Jotter" data-i18n="src"></a>
     </div>
   </section>
-  <section class="shots"><img class="l-en" src="assets/img/jotter.png?v=3" alt="Jotter main window" loading="lazy"><img class="l-de" src="assets/img/jotter.de.png" alt="Jotter-Hauptfenster" loading="lazy"></section>
+  <section class="shots"><img class="l-en" src="assets/img/jotter.png?v=4" alt="Jotter main window" loading="lazy"><img class="l-de" src="assets/img/jotter.de.png?v=4" alt="Jotter-Hauptfenster" loading="lazy"></section>
+  <section class="news">
+    <h2 data-i18n="newH"></h2>
+    <ul>
+      <li data-i18n="n1"></li>
+      <li data-i18n="n2"></li>
+      <li data-i18n="n3"></li>
+      <li data-i18n="n4"></li>
+      <li data-i18n="n5"></li>
+      <li data-i18n="n6"></li>
+    </ul>
+    <p><a href="release-notes.html" data-i18n="newMore"></a></p>
+  </section>
+  <h2 class="featH" data-i18n="featuresLabel"></h2>
   <section class="features jotter" data-i18n-aria="featuresLabel">
     <article class="card"><h3 data-i18n="f1h"></h3><p data-i18n="f1p"></p></article>
     <article class="card"><h3 data-i18n="f2h"></h3><p data-i18n="f2p"></p></article>
@@ -29,12 +52,16 @@
     <article class="card"><h3 data-i18n="f4h"></h3><p data-i18n="f4p"></p></article>
     <article class="card"><h3 data-i18n="f5h"></h3><p data-i18n="f5p"></p></article>
     <article class="card"><h3 data-i18n="f6h"></h3><p data-i18n="f6p"></p></article>
+    <article class="card"><h3 data-i18n="f7h"></h3><p data-i18n="f7p"></p></article>
+    <article class="card"><h3 data-i18n="f8h"></h3><p data-i18n="f8p"></p></article>
+    <article class="card"><h3 data-i18n="f9h"></h3><p data-i18n="f9p"></p></article>
   </section>
   <section class="info">
     <h2 data-i18n="infoH"></h2>
     <table>
-      <tr><td data-i18n="vLabel"></td><td>1.1.3-Alpha2</td></tr>
+      <tr><td data-i18n="vLabel"></td><td>1.1.4-Alpha1</td></tr>
       <tr><td data-i18n="pLabel"></td><td data-i18n="pVal"></td></tr>
+      <tr><td data-i18n="rLabel"></td><td data-i18n="rVal"></td></tr>
       <tr><td data-i18n="lLabel"></td><td data-i18n="lVal"></td></tr>
     </table>
   </section>
@@ -43,8 +70,44 @@
 <footer><div class="wrap"><span>&copy; PJI-Soft</span><a href="../impressum.html" data-i18n="legal"></a></div></footer>
 <script>
 window.T={
- en:{legal:"Legal notice",disc:"Alpha software: provided free of charge, as is, without warranty. Use at your own risk.",back:"&larr; All projects",src:"View on GitHub",rn:"Release notes",featuresLabel:"Features",infoH:"Details",vLabel:"Version",pLabel:"Platform",lLabel:"License",lead:"Tidies your voice notes automatically: local transcription, a fitting title, a clean file name.",dl:"Download installer",pVal:"Windows x64 (Android and Wear OS apps in the repository)",lVal:"GPL-3.0-or-later",f1h:"Local transcription",f1p:"Whisper runs on your machine, on an Nvidia GPU via CUDA or on the CPU. No cloud needed.",f2h:"Smart titles",f2p:"A small local AI model writes a short title and corrects words Whisper was unsure about.",f3h:"Automatic cleanup",f3p:"Removes recordings without speech, normalizes loudness and renames files to YYYY-MM-DD HHmm - Title.",f4h:"Safe by default",f4p:"Originals are backed up before changes, deleted notes go to the Recycle Bin, and nothing is touched until you choose a folder.",f5h:"Cloud backends and Drive sync",f5p:"OpenAI, Groq, Gemini, Deepgram, AssemblyAI, Anthropic or your own server, plus Google Drive sync with Android. All optional, off by default.",f6h:"Tray, themes and updates",f6p:"Tray icon with background watching, dark, light or system theme, English and German UI, and automatic updates on the channel you choose: Release, Beta or Alpha."},
- de:{legal:"Impressum",disc:"Alpha-Software: unentgeltlich, ohne Gewähr, Nutzung auf eigene Gefahr.",back:"&larr; Alle Projekte",src:"Auf GitHub ansehen",rn:"Release Notes",featuresLabel:"Funktionen",infoH:"Details",vLabel:"Version",pLabel:"Plattform",lLabel:"Lizenz",lead:"Räumt deine Sprachnotizen automatisch auf: lokale Transkription, passender Titel, saubere Dateinamen.",dl:"Installer herunterladen",pVal:"Windows x64 (Android- und Wear-OS-Apps im Repository)",lVal:"GPL-3.0-or-later",f1h:"Lokale Transkription",f1p:"Whisper läuft auf deinem Rechner, per CUDA auf der Nvidia-GPU oder auf der CPU. Keine Cloud nötig.",f2h:"Kluge Titel",f2p:"Ein kleines lokales KI-Modell erzeugt einen kurzen Titel und korrigiert unsichere Wörter.",f3h:"Automatisch aufgeräumt",f3p:"Entfernt Aufnahmen ohne Sprache, normalisiert die Lautstärke und benennt nach JJJJ-MM-TT HHmm - Titel um.",f4h:"Standardmäßig sicher",f4p:"Originale werden vor Änderungen gesichert, gelöschte Notizen landen im Papierkorb, und ohne gewählten Ordner passiert nichts.",f5h:"Cloud-Anbieter und Drive-Sync",f5p:"OpenAI, Groq, Gemini, Deepgram, AssemblyAI, Anthropic oder eigener Server, dazu Google-Drive-Sync mit Android. Alles optional, standardmäßig aus.",f6h:"Tray, Designs und Updates",f6p:"Tray-Symbol mit Hintergrundüberwachung, dunkles, helles oder System-Design, Oberfläche auf Englisch und Deutsch, dazu automatische Updates im gewählten Kanal: Release, Beta oder Alpha."}
+ en:{legal:"Legal notice",disc:"Alpha software: provided free of charge, as is, without warranty. Use at your own risk.",back:"&larr; All projects",src:"View on GitHub",rn:"Release notes",featuresLabel:"Features",infoH:"Details",vLabel:"Version",pLabel:"Platform",rLabel:"Requirements",lLabel:"License",
+ lead:"Tidies your voice notes automatically: local transcription, a fitting title, a clean file name. Record on your phone or watch, read it on your PC.",dl:"Download installer",
+ pVal:"Windows x64; Android and Wear OS apps to build from source",rVal:"No .NET or CUDA installation needed. A graphics card with a current driver is optional; without one Jotter runs on the CPU. Models are downloaded once.",lVal:"GPL-3.0-or-later",
+ newH:"New in 1.1.4",newMore:"All changes in the release notes &rarr;",
+ n1:"Star a recording to protect it from deleting.",
+ n2:"An info button shows details about a recording, including how it was transcribed.",
+ n3:"If the online service was away, Jotter transcribes online later by itself.",
+ n4:"Graphics cards work without CUDA, the installer is smaller, and graphics card problems no longer close Jotter.",
+ n5:"A Cancel button stops a model download or a local transcription, and interrupted downloads are resumed.",
+ n6:"Watch: a list of recordings with title and transcript, volume buttons and automatic clean-up.",
+ f1h:"Local transcription",f1p:"Whisper runs on your machine, on the graphics card via Vulkan or on the CPU. No cloud needed.",
+ f2h:"Smart titles",f2p:"A small local AI model writes a short title and corrects words Whisper was unsure about.",
+ f3h:"Automatic cleanup",f3p:"Removes recordings without speech, evens out loudness, trims silence, turns down clicks and renames files to YYYY-MM-DD HHmm - Title.",
+ f4h:"Safe by default",f4p:"Originals are backed up and can be restored, deleted notes go to the Recycle Bin, starred notes are never deleted, and nothing is touched until you choose a folder.",
+ f5h:"Find and listen",f5p:"Notes grouped by date, search across titles and transcripts, editable text and a waveform player with 5-second jumps and playback speed.",
+ f6h:"Cloud services and Drive sync",f6p:"OpenAI, Groq, Gemini, Deepgram, AssemblyAI, Anthropic or your own server, plus Google Drive sync between your devices. All optional, off by default.",
+ f7h:"Android app",f7p:"Record on your phone, transcribe with a cloud service, and keep notes, stars and edits in step with your PC through Google Drive.",
+ f8h:"Wear OS app",f8p:"Record on your wrist and send it to the phone. Read titles and transcripts and play recordings right on the watch.",
+ f9h:"Tray, themes and updates",f9p:"Tray icon with background watching, dark, light or system theme, English and German interface, and automatic updates from the Release, Beta or Alpha channel."},
+ de:{legal:"Impressum",disc:"Alpha-Software: unentgeltlich, ohne Gewähr, Nutzung auf eigene Gefahr.",back:"&larr; Alle Projekte",src:"Auf GitHub ansehen",rn:"Release Notes",featuresLabel:"Funktionen",infoH:"Details",vLabel:"Version",pLabel:"Plattform",rLabel:"Voraussetzungen",lLabel:"Lizenz",
+ lead:"Räumt deine Sprachnotizen automatisch auf: lokale Transkription, passender Titel, saubere Dateinamen. Aufnehmen mit Handy oder Uhr, lesen am PC.",dl:"Installer herunterladen",
+ pVal:"Windows x64; Android- und Wear-OS-App zum Selberbauen aus dem Quellcode",rVal:"Weder .NET noch CUDA nötig. Eine Grafikkarte mit aktuellem Treiber ist optional, sonst läuft Jotter auf der CPU. Die Modelle werden einmalig geladen.",lVal:"GPL-3.0-or-later",
+ newH:"Neu in 1.1.4",newMore:"Alle Änderungen in den Release Notes &rarr;",
+ n1:"Ein Stern schützt eine Aufnahme vor dem Löschen.",
+ n2:"Ein Info-Knopf zeigt Details zur Aufnahme, auch wie sie transkribiert wurde.",
+ n3:"War der Online-Dienst nicht erreichbar, holt Jotter die Online-Transkription später selbst nach.",
+ n4:"Die Grafikkarte läuft ohne CUDA, der Installer ist kleiner, und Grafikkarten-Probleme beenden Jotter nicht mehr.",
+ n5:"Ein Abbrechen-Knopf stoppt Modell-Download oder lokale Transkription, unterbrochene Downloads werden fortgesetzt.",
+ n6:"Uhr: Liste der Aufnahmen mit Titel und Transkript, Lautstärke-Knöpfe und automatisches Aufräumen.",
+ f1h:"Lokale Transkription",f1p:"Whisper läuft auf deinem Rechner, per Vulkan auf der Grafikkarte oder auf der CPU. Keine Cloud nötig.",
+ f2h:"Kluge Titel",f2p:"Ein kleines lokales KI-Modell erzeugt einen kurzen Titel und korrigiert unsichere Wörter.",
+ f3h:"Automatisch aufgeräumt",f3p:"Entfernt Aufnahmen ohne Sprache, gleicht die Lautstärke an, kürzt Stille, dämpft Klicks und benennt nach JJJJ-MM-TT HHmm - Titel um.",
+ f4h:"Standardmäßig sicher",f4p:"Originale werden gesichert und lassen sich wiederherstellen, Gelöschtes landet im Papierkorb, Notizen mit Stern werden nie gelöscht, und ohne gewählten Ordner passiert nichts.",
+ f5h:"Finden und anhören",f5p:"Notizen nach Datum gruppiert, Suche in Titeln und Transkripten, bearbeitbarer Text und ein Wellenform-Player mit 5-Sekunden-Sprüngen und Wiedergabetempo.",
+ f6h:"Cloud-Dienste und Drive-Sync",f6p:"OpenAI, Groq, Gemini, Deepgram, AssemblyAI, Anthropic oder eigener Server, dazu Google-Drive-Abgleich zwischen deinen Geräten. Alles optional, standardmäßig aus.",
+ f7h:"Android-App",f7p:"Aufnehmen mit dem Handy, transkribieren über einen Cloud-Dienst, und Notizen, Sterne und Bearbeitungen per Google Drive mit dem PC abgleichen.",
+ f8h:"Wear-OS-App",f8p:"Am Handgelenk aufnehmen und ans Handy senden. Titel und Transkripte lesen und Aufnahmen direkt auf der Uhr abspielen.",
+ f9h:"Tray, Designs und Updates",f9p:"Tray-Symbol mit Hintergrundüberwachung, dunkles, helles oder System-Design, Oberfläche auf Englisch und Deutsch, automatische Updates im Kanal Release, Beta oder Alpha."}
 };
 </script>
 <script src="../assets/lang.js?v=2"></script>
