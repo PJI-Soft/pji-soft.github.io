@@ -23,6 +23,47 @@
     <h1 data-i18n="title"></h1>
     <p class="note" data-i18n="intro"></p>
     <div class="l-en">
+<h2>1.1.4-Alpha2 (2026-12-24)</h2>
+<h3>Changed</h3>
+<ul>
+<li>Windows and Android: long recordings are transcribed online in full; they go to the service in pieces, cut in pauses.</li>
+<li>Watch: tapping the mic on the tile starts recording right there, without opening the app.</li>
+<li>Windows: the local AI corrects unclear words in long transcripts faster.</li>
+<li>Windows: with &quot;Automatic&quot;, the local AI for titles loads on the processor while the card still transcribes.</li>
+<li>Windows: the local AI makes titles and corrections for short notes much faster: it reads its instructions only once.</li>
+<li>Windows: &quot;Graphics card only&quot; now keeps titles and corrections on the card too. On a card too small for both local models they take turns, and a run first makes all transcripts, then all titles.</li>
+<li>Windows: with &quot;Automatic&quot; on such a card, Jotter does the same when so many recordings wait that it is faster than titles on the processor.</li>
+<li>Android: the phone only contacts the watch when a title, transcript or audio really changed.</li>
+<li>Watch: the progress ring in the player fades out softly behind its tip.</li>
+<li>Watch: swiping down in the menu goes back to the main screen.</li>
+<li>Watch: the small buttons beside the record button look like the ones in the player, in the app and on the tile; discarding is a red bin.</li>
+<li>Watch: a small sign at the bottom of the main screen shows that swiping up opens the menu; tapping it opens it too.</li>
+<li>Windows and Android: when a note was changed on two devices, the later edit wins, not the one that reached Google Drive last. The other version is kept aside as before.</li>
+<li>Android: fewer rounds with Google Drive: a refresh or several quick changes are synced once, not several times in a row.</li>
+<li>Android: a new recording goes to Google Drive once, when it is finished, also when it arrives while another one is processed.</li>
+<li>Windows: changes made while a sync with Google Drive is running go up together right after it, not minutes later.</li>
+<li>Windows and Android: several stars set in a row go to Google Drive with one sync.</li>
+<li>Windows: a new recording in the audio folder goes to Google Drive once, when it has its title and transcript, not first as it was recorded.</li>
+<li>Windows: the look at Google Drive every 2 minutes only asks whether anything changed; the whole list is fetched when something did, and every 30 minutes.</li>
+<li>Windows: when a run that first makes all transcripts is stopped or the app closes before the titles, the next run continues with those transcripts instead of making them again.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>Windows and Android: transcripts the online service returns all in lowercase get capitals and punctuation, short ones too.</li>
+<li>Windows and Android: a list that is at the top stays there when new recordings arrive, so they are in view.</li>
+<li>Android: after a change of the audio folder, the watch no longer gets title, transcript or audio from another recording with the same name.</li>
+<li>Windows: the CPU light now shows when the local AI makes titles and corrections on the processor (the GPU light was on instead).</li>
+<li>Watch: the time on the tile counts on during a recording.</li>
+<li>Watch: the tile asks before it discards a recording, like the app.</li>
+<li>Android and Watch: a recording deleted on the phone or on Windows also disappears from the watch.</li>
+<li>Watch: the recordings list stays where it was after going back from the player.</li>
+<li>Watch: the time no longer flashes when going back to a scrolled recordings list; it fades in and out softly.</li>
+<li>Watch: the title in the player no longer flickers after going back from the transcript.</li>
+<li>Watch: starting a recording from the tile no longer shows a short fade.</li>
+<li>Watch: the big button no longer shifts by a few pixels when a recording starts, in the app and on the tile.</li>
+<li>Windows and Android: a recording just over the length limit of an online service no longer leaves a tiny last piece, which could fail or add invented words.</li>
+<li>Android: a recording that went to Google Drive unfinished while the online service was away is not transcribed a second time when another device has finished it meanwhile.</li>
+</ul>
 <h2>1.1.4-Alpha1 (2026-12-23)</h2>
 <h3>New</h3>
 <ul>
@@ -79,7 +120,7 @@
 <h3>Changed</h3>
 <ul>
 <li>Windows: switches slide softly instead of jumping.</li>
-<li>Android: the note's Play button is a gold disc like the record button.</li>
+<li>Android: the note&#x27;s Play button is a gold disc like the record button.</li>
 <li>Watch: the tile looks like the app: same background, button and lettering.</li>
 <li>Watch: starting from the tile shows no splash icon and fades in softly.</li>
 <li>Watch: a running recording shows the Jotter feather on the watch face instead of a second microphone.</li>
@@ -150,7 +191,7 @@
 <h3>Changed</h3>
 <ul>
 <li>New feather app icon.</li>
-<li>Windows: themed delete question and close question, both with &quot;Don't ask again&quot;.</li>
+<li>Windows: themed delete question and close question, both with &quot;Don&#x27;t ask again&quot;.</li>
 <li>Android: redesigned list, player and settings; pull-to-refresh.</li>
 <li>Watch: redesigned app and tile.</li>
 </ul>
@@ -195,6 +236,47 @@
 </ul>
     </div>
     <div class="l-de">
+<h2>1.1.4-Alpha2 (2026-12-24)</h2>
+<h3>Geändert</h3>
+<ul>
+<li>Windows und Android: lange Aufnahmen werden online vollständig transkribiert; sie gehen in Teilen an den Dienst, geschnitten in Sprechpausen.</li>
+<li>Uhr: Antippen des Mikrofons auf der Kachel nimmt direkt auf, ohne die App zu öffnen.</li>
+<li>Windows: die lokale KI korrigiert unklare Wörter in langen Transkripten schneller.</li>
+<li>Windows: mit &quot;Automatisch&quot; lädt die lokale KI für Titel schon auf dem Prozessor, während die Karte noch transkribiert.</li>
+<li>Windows: die lokale KI macht Titel und Korrekturen für kurze Notizen deutlich schneller: sie liest ihre Anweisungen nur noch einmal.</li>
+<li>Windows: &quot;Nur Grafikkarte&quot; hält jetzt auch Titel und Korrekturen auf der Karte. Auf einer Karte, die für beide lokalen Modelle zu klein ist, wechseln sie sich ab, und ein Durchlauf macht erst alle Transkripte, dann alle Titel.</li>
+<li>Windows: mit &quot;Automatisch&quot; macht Jotter das auf so einer Karte genauso, wenn so viele Aufnahmen warten, dass es schneller ist als Titel auf dem Prozessor.</li>
+<li>Android: das Handy meldet sich nur noch bei der Uhr, wenn sich Titel, Transkript oder Audio wirklich geändert haben.</li>
+<li>Uhr: der Fortschrittskreis im Player läuft hinter der Spitze weich aus.</li>
+<li>Uhr: Wischen nach unten im Menü führt zurück zum Startbildschirm.</li>
+<li>Uhr: die kleinen Knöpfe neben dem Aufnahmeknopf sehen aus wie die im Player, in der App und auf der Kachel; Verwerfen ist ein roter Mülleimer.</li>
+<li>Uhr: ein kleines Zeichen unten im Startbildschirm zeigt, dass Hochwischen das Menü öffnet; Antippen öffnet es auch.</li>
+<li>Windows und Android: wurde eine Notiz auf zwei Geräten geändert, gewinnt die spätere Bearbeitung, nicht die, die zuletzt bei Google Drive ankam. Die andere Fassung wird wie bisher aufgehoben.</li>
+<li>Android: weniger Abgleiche mit Google Drive: ein Aktualisieren oder mehrere schnelle Änderungen werden einmal abgeglichen, nicht mehrmals hintereinander.</li>
+<li>Android: eine neue Aufnahme geht einmal zu Google Drive, wenn sie fertig ist, auch wenn sie ankommt, während eine andere verarbeitet wird.</li>
+<li>Windows: Änderungen während eines laufenden Abgleichs mit Google Drive gehen direkt danach gemeinsam hoch, nicht erst Minuten später.</li>
+<li>Windows und Android: mehrere Sterne hintereinander gehen mit einem Abgleich zu Google Drive.</li>
+<li>Windows: eine neue Aufnahme im Audio-Ordner geht einmal zu Google Drive, wenn sie Titel und Transkript hat, nicht vorher schon so, wie sie aufgenommen wurde.</li>
+<li>Windows: der Blick nach Google Drive alle 2 Minuten fragt nur noch, ob sich etwas geändert hat; die ganze Liste wird geholt, wenn das so ist, und alle 30 Minuten.</li>
+<li>Windows: wird ein Durchlauf, der erst alle Transkripte macht, vor den Titeln gestoppt oder die App geschlossen, macht der nächste mit diesen Transkripten weiter, statt sie neu zu erstellen.</li>
+</ul>
+<h3>Behoben</h3>
+<ul>
+<li>Windows und Android: Transkripte, die der Online-Dienst komplett klein liefert, bekommen Großschreibung und Satzzeichen, auch kurze.</li>
+<li>Windows und Android: steht die Liste ganz oben, bleibt sie bei neuen Aufnahmen dort, sodass diese sofort zu sehen sind.</li>
+<li>Android: nach einem Wechsel des Audio-Ordners bekommt die Uhr Titel, Transkript oder Audio nicht mehr von einer anderen Aufnahme mit gleichem Namen.</li>
+<li>Windows: das CPU-Licht leuchtet jetzt, wenn die lokale KI Titel und Korrekturen auf dem Prozessor macht (bisher leuchtete das GPU-Licht).</li>
+<li>Uhr: die Zeit auf der Kachel läuft während der Aufnahme mit.</li>
+<li>Uhr: die Kachel fragt vor dem Verwerfen einer Aufnahme nach, wie die App.</li>
+<li>Android und Uhr: eine am Handy oder unter Windows gelöschte Aufnahme verschwindet auch von der Uhr.</li>
+<li>Uhr: die Aufnahmenliste steht nach dem Zurückwischen aus dem Player wieder an derselben Stelle.</li>
+<li>Uhr: die Uhrzeit blitzt beim Zurückwischen in eine gescrollte Aufnahmenliste nicht mehr auf; sie blendet weich ein und aus.</li>
+<li>Uhr: der Titel im Player flackert nach dem Zurückwischen aus dem Transkript nicht mehr.</li>
+<li>Uhr: der Start einer Aufnahme über die Kachel zeigt keine kurze Überblendung mehr.</li>
+<li>Uhr: der große Knopf verschiebt sich beim Start einer Aufnahme nicht mehr um ein paar Pixel, in der App und auf der Kachel.</li>
+<li>Windows und Android: eine Aufnahme knapp über der Längengrenze eines Online-Dienstes hinterlässt kein winziges letztes Teil mehr, das scheitern oder erfundene Wörter anhängen konnte.</li>
+<li>Android: eine Aufnahme, die unfertig zu Google Drive ging, während der Online-Dienst ausfiel, wird nicht ein zweites Mal transkribiert, wenn ein anderes Gerät sie inzwischen fertig gemacht hat.</li>
+</ul>
 <h2>1.1.4-Alpha1 (2026-12-23)</h2>
 <h3>Neu</h3>
 <ul>
