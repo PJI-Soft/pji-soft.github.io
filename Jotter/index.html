@@ -26,7 +26,7 @@
     <h1>Jotter</h1>
     <p class="lead" data-i18n="lead"></p>
     <div class="btns">
-      <a class="btn" href="https://github.com/Zytrel/Jotter/releases/download/v1.1.4-Alpha1/Jotter-Setup-v1.1.4-Alpha1-Release.exe" ><span data-i18n="dl"></span><small>Win x64 · v1.1.4-Alpha1</small></a>
+      <a class="btn" href="https://github.com/Zytrel/Jotter/releases/download/v1.1.4-Alpha2/Jotter-Setup-v1.1.4-Alpha2-Release.exe" ><span data-i18n="dl"></span><small>Win x64 · v1.1.4-Alpha2</small></a>
       <a class="btn ghost" href="release-notes.html" data-i18n="rn"></a>
       <a class="btn ghost" href="https://github.com/Zytrel/Jotter" data-i18n="src"></a>
     </div>
@@ -59,7 +59,7 @@
   <section class="info">
     <h2 data-i18n="infoH"></h2>
     <table>
-      <tr><td data-i18n="vLabel"></td><td>1.1.4-Alpha1</td></tr>
+      <tr><td data-i18n="vLabel"></td><td>1.1.4-Alpha2</td></tr>
       <tr><td data-i18n="pLabel"></td><td data-i18n="pVal"></td></tr>
       <tr><td data-i18n="rLabel"></td><td data-i18n="rVal"></td></tr>
       <tr><td data-i18n="lLabel"></td><td data-i18n="lVal"></td></tr>
@@ -74,12 +74,12 @@ window.T={
  lead:"Tidies your voice notes automatically: local transcription, a fitting title, a clean file name. Record on your phone or watch, read it on your PC.",dl:"Download installer",
  pVal:"Windows x64; Android and Wear OS apps to build from source",rVal:"No .NET or CUDA installation needed. A graphics card with a current driver is optional; without one Jotter runs on the CPU. Models are downloaded once.",lVal:"GPL-3.0-or-later",
  newH:"New in 1.1.4",newMore:"All changes in the release notes &rarr;",
- n1:"Star a recording to protect it from deleting.",
- n2:"An info button shows details about a recording, including how it was transcribed.",
- n3:"If the online service was away, Jotter transcribes online later by itself.",
- n4:"Graphics cards work without CUDA, the installer is smaller, and graphics card problems no longer close Jotter.",
- n5:"A Cancel button stops a model download or a local transcription, and interrupted downloads are resumed.",
- n6:"Watch: a list of recordings with title and transcript, volume buttons and automatic clean-up.",
+ n1:"Long recordings are transcribed online in full, sent in pieces cut in pauses.",
+ n2:"The local AI makes titles and corrections much faster, most of all for short notes.",
+ n3:"Watch: tap the mic on the tile to record right there, without opening the app.",
+ n4:"Star a recording to protect it from deleting, and see its details with the info button.",
+ n5:"Graphics cards work without CUDA, the installer is smaller, and graphics card problems no longer close Jotter.",
+ n6:"Google Drive sync does less work. If a note was changed on two devices, the later edit wins and the other version is kept.",
  f1h:"Local transcription",f1p:"Whisper runs on your machine, on the graphics card via Vulkan or on the CPU. No cloud needed.",
  f2h:"Smart titles",f2p:"A small local AI model writes a short title and corrects words Whisper was unsure about.",
  f3h:"Automatic cleanup",f3p:"Removes recordings without speech, evens out loudness, trims silence, turns down clicks and renames files to YYYY-MM-DD HHmm - Title.",
@@ -93,12 +93,12 @@ window.T={
  lead:"Räumt deine Sprachnotizen automatisch auf: lokale Transkription, passender Titel, saubere Dateinamen. Aufnehmen mit Handy oder Uhr, lesen am PC.",dl:"Installer herunterladen",
  pVal:"Windows x64; Android- und Wear-OS-App zum Selberbauen aus dem Quellcode",rVal:"Weder .NET noch CUDA nötig. Eine Grafikkarte mit aktuellem Treiber ist optional, sonst läuft Jotter auf der CPU. Die Modelle werden einmalig geladen.",lVal:"GPL-3.0-or-later",
  newH:"Neu in 1.1.4",newMore:"Alle Änderungen in den Release Notes &rarr;",
- n1:"Ein Stern schützt eine Aufnahme vor dem Löschen.",
- n2:"Ein Info-Knopf zeigt Details zur Aufnahme, auch wie sie transkribiert wurde.",
- n3:"War der Online-Dienst nicht erreichbar, holt Jotter die Online-Transkription später selbst nach.",
- n4:"Die Grafikkarte läuft ohne CUDA, der Installer ist kleiner, und Grafikkarten-Probleme beenden Jotter nicht mehr.",
- n5:"Ein Abbrechen-Knopf stoppt Modell-Download oder lokale Transkription, unterbrochene Downloads werden fortgesetzt.",
- n6:"Uhr: Liste der Aufnahmen mit Titel und Transkript, Lautstärke-Knöpfe und automatisches Aufräumen.",
+ n1:"Lange Aufnahmen werden online vollständig transkribiert, in Stücken, die in Pausen geschnitten sind.",
+ n2:"Die lokale KI erstellt Titel und Korrekturen deutlich schneller, vor allem bei kurzen Notizen.",
+ n3:"Uhr: Ein Tipp auf das Mikrofon der Kachel nimmt direkt dort auf, ohne die App zu öffnen.",
+ n4:"Ein Stern schützt eine Aufnahme vor dem Löschen, der Info-Knopf zeigt ihre Details.",
+ n5:"Die Grafikkarte läuft ohne CUDA, der Installer ist kleiner, und Grafikkarten-Probleme beenden Jotter nicht mehr.",
+ n6:"Der Google-Drive-Abgleich arbeitet sparsamer. Wurde eine Notiz auf zwei Geräten geändert, gewinnt die spätere Änderung, die andere Fassung bleibt erhalten.",
  f1h:"Lokale Transkription",f1p:"Whisper läuft auf deinem Rechner, per Vulkan auf der Grafikkarte oder auf der CPU. Keine Cloud nötig.",
  f2h:"Kluge Titel",f2p:"Ein kleines lokales KI-Modell erzeugt einen kurzen Titel und korrigiert unsichere Wörter.",
  f3h:"Automatisch aufgeräumt",f3p:"Entfernt Aufnahmen ohne Sprache, gleicht die Lautstärke an, kürzt Stille, dämpft Klicks und benennt nach JJJJ-MM-TT HHmm - Titel um.",
