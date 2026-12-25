@@ -26,7 +26,7 @@
     <h1>Jotter</h1>
     <p class="lead" data-i18n="lead"></p>
     <div class="btns">
-      <a class="btn" href="https://github.com/Zytrel/Jotter/releases/download/v1.2.0-Alpha2/Jotter-Setup-v1.2.0-Alpha2-Release.exe" ><span data-i18n="dl"></span><small>Win x64 · v1.2.0-Alpha2</small></a>
+      <a class="btn" href="https://github.com/Zytrel/Jotter/releases/download/v1.2.1-Alpha1/Jotter-Setup-v1.2.1-Alpha1-Release.exe" ><span data-i18n="dl"></span><small>Win x64 · v1.2.1-Alpha1</small></a>
       <a class="btn ghost" href="release-notes.html" data-i18n="rn"></a>
       <a class="btn ghost" href="https://github.com/Zytrel/Jotter" data-i18n="src"></a>
     </div>
@@ -59,7 +59,7 @@
   <section class="info">
     <h2 data-i18n="infoH"></h2>
     <table>
-      <tr><td data-i18n="vLabel"></td><td>1.2.0-Alpha2</td></tr>
+      <tr><td data-i18n="vLabel"></td><td>1.2.1-Alpha1</td></tr>
       <tr><td data-i18n="pLabel"></td><td data-i18n="pVal"></td></tr>
       <tr><td data-i18n="rLabel"></td><td data-i18n="rVal"></td></tr>
       <tr><td data-i18n="lLabel"></td><td data-i18n="lVal"></td></tr>
@@ -71,39 +71,39 @@
 <script>
 window.T={
  en:{legal:"Legal notice",disc:"Alpha software: provided free of charge, as is, without warranty. Use at your own risk.",back:"&larr; All projects",src:"View on GitHub",rn:"Release notes",featuresLabel:"Features",infoH:"Details",vLabel:"Version",pLabel:"Platform",rLabel:"Requirements",lLabel:"License",
- lead:"Tidies your voice notes automatically: local transcription, a fitting title, a clean file name. Record on your phone or watch, read it on your PC.",dl:"Download installer",
+ lead:"Tidies your voice notes automatically: local transcription, a fitting title, a clean file name. Record on your PC, phone or watch, read it on your PC.",dl:"Download installer",
  pVal:"Windows x64; Android and Wear OS apps to build from source",rVal:"No .NET or CUDA installation needed. A graphics card with a current driver is optional; without one Jotter runs on the CPU. Models are downloaded once.",lVal:"GPL-3.0-or-later",
- newH:"New in 1.2.0",newMore:"All changes in the release notes &rarr;",
- n1:"Delete old recordings automatically after a period you choose. Off by default, starred recordings always stay.",
- n2:"Android: two home screen widgets, one that records with a tap and one with your recordings.",
- n3:"Android: a light theme, and a two-column layout on tablets, unfolded foldables and phones held sideways.",
- n4:"Watch: with “Full sync” you find every recording of your phone on your wrist and can play it.",
- n5:"You choose how often Jotter looks at Google Drive.",
- n6:"Windows: edits are saved with “Save changes”, and better titles instead of glued-together words.",
+ newH:"New in 1.2.1",newMore:"All changes in the release notes &rarr;",
+ n1:"Windows: record right in Jotter with the gold microphone button over the note list.",
+ n2:"Transcripts can also be saved as Google Docs on your Drive. Off by default.",
+ n3:"Corrections in the transcript have a dotted gold line; a click or tap accepts them.",
+ n4:"A star filter shows only your starred notes.",
+ n5:"Android: four more online services, and sharing a note as text, for example to Google Keep.",
+ n6:"Recordings in stereo when the microphone delivers it, and on Windows processed files keep their sound quality.",
  f1h:"Local transcription",f1p:"Whisper runs on your machine, on the graphics card via Vulkan or on the CPU. No cloud needed.",
  f2h:"Smart titles",f2p:"A small local AI model writes a short title and corrects words Whisper was unsure about.",
  f3h:"Automatic cleanup",f3p:"Removes recordings without speech, evens out loudness, trims silence, turns down clicks and renames files to YYYY-MM-DD HHmm - Title.",
  f4h:"Safe by default",f4p:"Originals are backed up and can be restored, deleted notes go to the Recycle Bin, starred notes are never deleted, and nothing is touched until you choose a folder.",
- f5h:"Find and listen",f5p:"Notes grouped by date, search across titles and transcripts, editable text and a waveform player with 5-second jumps and playback speed.",
+ f5h:"Find and listen",f5p:"Notes grouped by date, search across titles and transcripts, a star filter, editable text and a waveform player with 5-second jumps and playback speed.",
  f6h:"Cloud services and Drive sync",f6p:"OpenAI, Groq, Gemini, Deepgram, AssemblyAI, Anthropic or your own server, plus Google Drive sync between your devices. All optional, off by default.",
  f7h:"Android app",f7p:"Record on your phone, also from a home screen widget, transcribe with a cloud service, and keep notes, stars and edits in step with your PC through Google Drive.",
  f8h:"Wear OS app",f8p:"Record on your wrist and send it to the phone. Read titles and transcripts and play recordings right on the watch.",
  f9h:"Tray, themes and updates",f9p:"Tray icon with background watching, dark, light or system theme, English and German interface, and automatic updates from the Release, Beta or Alpha channel."},
  de:{legal:"Impressum",disc:"Alpha-Software: unentgeltlich, ohne Gewähr, Nutzung auf eigene Gefahr.",back:"&larr; Alle Projekte",src:"Auf GitHub ansehen",rn:"Release Notes",featuresLabel:"Funktionen",infoH:"Details",vLabel:"Version",pLabel:"Plattform",rLabel:"Voraussetzungen",lLabel:"Lizenz",
- lead:"Räumt deine Sprachnotizen automatisch auf: lokale Transkription, passender Titel, saubere Dateinamen. Aufnehmen mit Handy oder Uhr, lesen am PC.",dl:"Installer herunterladen",
+ lead:"Räumt deine Sprachnotizen automatisch auf: lokale Transkription, passender Titel, saubere Dateinamen. Aufnehmen mit PC, Handy oder Uhr, lesen am PC.",dl:"Installer herunterladen",
  pVal:"Windows x64; Android- und Wear-OS-App zum Selberbauen aus dem Quellcode",rVal:"Weder .NET noch CUDA nötig. Eine Grafikkarte mit aktuellem Treiber ist optional, sonst läuft Jotter auf der CPU. Die Modelle werden einmalig geladen.",lVal:"GPL-3.0-or-later",
- newH:"Neu in 1.2.0",newMore:"Alle Änderungen in den Release Notes &rarr;",
- n1:"Alte Aufnahmen nach einer selbst gewählten Zeit automatisch löschen. Standardmäßig aus, Aufnahmen mit Stern bleiben immer.",
- n2:"Android: zwei Widgets für den Startbildschirm, eines nimmt per Tipp auf, eines zeigt deine Aufnahmen.",
- n3:"Android: helles Design und zweispaltige Ansicht auf Tablets, aufgeklappten Foldables und im Querformat.",
- n4:"Uhr: Mit „Kompletter Sync“ hast du alle Aufnahmen des Handys am Handgelenk und kannst sie abspielen.",
- n5:"Du bestimmst, wie oft Jotter in Google Drive nachsieht.",
- n6:"Windows: Bearbeitungen werden mit „Änderungen speichern“ gesichert, und bessere Titel statt zusammengeklebter Wörter.",
+ newH:"Neu in 1.2.1",newMore:"Alle Änderungen in den Release Notes &rarr;",
+ n1:"Windows: Direkt in Jotter aufnehmen, mit dem goldenen Mikrofon-Knopf über der Notizliste.",
+ n2:"Transkripte lassen sich zusätzlich als Google Docs in deinem Drive speichern. Standardmäßig aus.",
+ n3:"Korrekturen im Transkript sind golden gepunktet unterstrichen, ein Klick oder Tipp übernimmt sie.",
+ n4:"Ein Sternfilter zeigt nur die Notizen mit Stern.",
+ n5:"Android: vier weitere Online-Dienste, und Notizen als Text teilen, zum Beispiel an Google Keep.",
+ n6:"Aufnahmen in Stereo, wenn das Mikrofon es liefert, und unter Windows behalten verarbeitete Dateien ihre Tonqualität.",
  f1h:"Lokale Transkription",f1p:"Whisper läuft auf deinem Rechner, per Vulkan auf der Grafikkarte oder auf der CPU. Keine Cloud nötig.",
  f2h:"Kluge Titel",f2p:"Ein kleines lokales KI-Modell erzeugt einen kurzen Titel und korrigiert unsichere Wörter.",
  f3h:"Automatisch aufgeräumt",f3p:"Entfernt Aufnahmen ohne Sprache, gleicht die Lautstärke an, kürzt Stille, dämpft Klicks und benennt nach JJJJ-MM-TT HHmm - Titel um.",
  f4h:"Standardmäßig sicher",f4p:"Originale werden gesichert und lassen sich wiederherstellen, Gelöschtes landet im Papierkorb, Notizen mit Stern werden nie gelöscht, und ohne gewählten Ordner passiert nichts.",
- f5h:"Finden und anhören",f5p:"Notizen nach Datum gruppiert, Suche in Titeln und Transkripten, bearbeitbarer Text und ein Wellenform-Player mit 5-Sekunden-Sprüngen und Wiedergabetempo.",
+ f5h:"Finden und anhören",f5p:"Notizen nach Datum gruppiert, Suche in Titeln und Transkripten, Sternfilter, bearbeitbarer Text und ein Wellenform-Player mit 5-Sekunden-Sprüngen und Wiedergabetempo.",
  f6h:"Cloud-Dienste und Drive-Sync",f6p:"OpenAI, Groq, Gemini, Deepgram, AssemblyAI, Anthropic oder eigener Server, dazu Google-Drive-Abgleich zwischen deinen Geräten. Alles optional, standardmäßig aus.",
  f7h:"Android-App",f7p:"Aufnehmen mit dem Handy, auch per Widget vom Startbildschirm, transkribieren über einen Cloud-Dienst, und Notizen, Sterne und Bearbeitungen per Google Drive mit dem PC abgleichen.",
  f8h:"Wear-OS-App",f8p:"Am Handgelenk aufnehmen und ans Handy senden. Titel und Transkripte lesen und Aufnahmen direkt auf der Uhr abspielen.",
