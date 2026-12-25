@@ -23,6 +23,45 @@
     <h1 data-i18n="title"></h1>
     <p class="note" data-i18n="intro"></p>
     <div class="l-en">
+<h2>1.2.1-Alpha1 (2026-12-25)</h2>
+<h3>New</h3>
+<ul>
+<li>Windows: record right in Jotter with the gold microphone button over the note list. If Jotter or the computer stops meanwhile, what was recorded is saved at the next start.</li>
+<li>Windows and Android: &quot;Save transcripts as Google Docs&quot; in the Google Drive settings, off by default. Every transcript is then also a Google Doc in the folder &quot;Transcripts&quot; and follows changes made in Jotter; edits in the document do not come back.</li>
+<li>Windows and Android: corrections in the transcript have a dotted gold line. A click or tap keeps the correction, or the word that was only unclear, and removes the mark.</li>
+<li>Windows and Android: &quot;How to get API keys&quot; in the settings of the online services explains the providers and links to their key pages.</li>
+<li>Android: Google Gemini, Anthropic, AssemblyAI and Deepgram as online services. Transcription and titles can use different providers.</li>
+<li>Android: Share on a note can now send title and transcript as text, for example to Google Keep, the audio file as before, or both. The app you shared with last stands on top of the menu.</li>
+<li>Windows: a star behind &quot;Unread&quot; shows starred notes only. It works together with &quot;Unread&quot; and the search.</li>
+<li>Android: search, &quot;Unread&quot; and a star for starred recordings only stand in one row above the list, on phones and tablets. They work together.</li>
+<li>Android: &quot;Ask before deletion&quot; in the settings under &quot;Files&quot;, on by default. &quot;Don't ask again&quot; in the question switches it off.</li>
+</ul>
+<h3>Changed</h3>
+<ul>
+<li>Android: the waveform while recording looks like the one in the player. Quiet speech shows clearly, and the bars run evenly instead of jumping.</li>
+<li>Windows and Android: recordings are made in stereo when the microphone delivers it. Loudness is adjusted for both channels together.</li>
+<li>Android: the logo on the start screen is slightly larger on tablets.</li>
+<li>Android: a new recording shows in the list right away, also while Jotter syncs or transcribes another one.</li>
+<li>Windows: new recordings in the folder show in the list after about a second instead of 15.</li>
+<li>Windows and Android: a note you open loses its green dot on your other devices sooner.</li>
+<li>Windows and Android: with Google Drive the recording date stays fixed, also after a rename. The info window and &quot;Delete old recordings&quot; use it; recordings already on Drive get theirs bit by bit.</li>
+<li>Windows: the settings page &quot;Recordings&quot; is now &quot;Files&quot;; the new page &quot;Tuning&quot; holds the microphone, the sound quality and the processing.</li>
+<li>Windows: processed recordings keep their sound quality instead of always being saved with 96 kbps.</li>
+<li>Windows: the refresh button also takes up recordings that still wait for their transcript, even after &quot;Cancel&quot;, as long as Auto-transcribe is on.</li>
+<li>Windows and Android: the online providers with a free tier come first in the lists.</li>
+<li>Windows: Deepgram is told with every request not to use the audio to improve its models.</li>
+<li>Android: recordings are always saved as .m4a. The Opus format is gone because Jotter for Windows cannot process it; Opus recordings you have still play.</li>
+<li>Android: the sound quality &quot;Low&quot; uses 96 instead of 64 kbps.</li>
+<li>Android: while recording, an outlined bin discards the recording instead of an X.</li>
+<li>Android: on tablets sorting has its own button at the top again.</li>
+<li>Android: the switch &quot;Send edited audio back to the watch&quot; is gone. A watch that keeps its recordings (&quot;Delete after sync&quot; off on the watch) now gets edited audio by itself, like title and transcript.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>Windows: saving an edited transcript no longer fails when the file is in use for a moment. If it cannot be saved, a message says so and the text stays.</li>
+<li>Android: a second recording from the widget or the watch that arrives while the first one is being worked on is now processed (volume, silence, clicks) before it is transcribed, too.</li>
+<li>Windows: titles and corrections from Anthropic and the larger Gemini models could fail or come back empty.</li>
+</ul>
 <h2>1.2.0-Alpha2 (2026-12-25)</h2>
 <h3>New</h3>
 <ul>
@@ -281,6 +320,45 @@
 </ul>
     </div>
     <div class="l-de">
+<h2>1.2.1-Alpha1 (2026-12-25)</h2>
+<h3>Neu</h3>
+<ul>
+<li>Windows: Aufnehmen direkt in Jotter mit dem goldenen Mikrofon-Knopf über der Notizliste. Endet Jotter oder der Computer mittendrin, wird das Aufgenommene beim nächsten Start gespeichert.</li>
+<li>Windows und Android: „Transkripte als Google Docs ablegen“ in den Google-Drive-Einstellungen, standardmäßig aus. Jedes Transkript liegt dann auch als Google Doc im Ordner „Transcripts“ und folgt Änderungen in Jotter; Änderungen im Dokument kommen nicht zurück.</li>
+<li>Windows und Android: Korrekturen im Transkript sind golden punktiert unterstrichen. Ein Klick oder Tipp behält die Korrektur, oder das nur unklare Wort, und entfernt die Markierung.</li>
+<li>Windows und Android: „So bekommst du API-Schlüssel“ in den Einstellungen der Online-Dienste erklärt die Anbieter und verlinkt ihre Schlüsselseiten.</li>
+<li>Android: Google Gemini, Anthropic, AssemblyAI und Deepgram als Online-Dienste. Transkription und Titel können verschiedene Anbieter nutzen.</li>
+<li>Android: Teilen in einer Notiz kann jetzt Titel und Transkript als Text verschicken, zum Beispiel an Google Keep, wie bisher die Audiodatei oder beides. Die zuletzt benutzte App steht oben im Menü.</li>
+<li>Windows: Ein Stern hinter „Ungelesen“ zeigt nur Notizen mit Stern. Er lässt sich mit „Ungelesen“ und der Suche kombinieren.</li>
+<li>Android: Suche, „Ungelesen“ und ein Stern für markierte Aufnahmen stehen in einer Zeile über der Liste, auf Handy und Tablet. Alle drei lassen sich kombinieren.</li>
+<li>Android: „Vor dem Löschen nachfragen“ in den Einstellungen unter „Dateien“, standardmäßig an. „Nicht mehr fragen“ in der Rückfrage schaltet es aus.</li>
+</ul>
+<h3>Geändert</h3>
+<ul>
+<li>Android: Die Wellenform beim Aufnehmen sieht aus wie die im Player. Leise Sprache ist gut zu sehen, und die Balken laufen gleichmäßig statt zu springen.</li>
+<li>Windows und Android: Aufnahmen werden in Stereo gemacht, wenn das Mikrofon Stereo liefert. Die Lautstärke wird für beide Kanäle gemeinsam angepasst.</li>
+<li>Android: Das Logo auf dem Startbildschirm ist auf Tablets etwas größer.</li>
+<li>Android: Eine neue Aufnahme steht sofort in der Liste, auch während Jotter abgleicht oder eine andere transkribiert.</li>
+<li>Windows: Neue Aufnahmen im Ordner stehen nach etwa einer Sekunde in der Liste statt erst nach 15.</li>
+<li>Windows und Android: Eine geöffnete Notiz verliert ihren grünen Punkt schneller auch auf deinen anderen Geräten.</li>
+<li>Windows und Android: Mit Google Drive bleibt das Aufnahmedatum fest, auch nach einem Umbenennen. Das Info-Fenster und „Alte Aufnahmen löschen“ nutzen es; Aufnahmen, die schon auf Drive liegen, bekommen es nach und nach.</li>
+<li>Windows: Die Einstellungsseite „Aufnahmen“ heißt jetzt „Dateien“; die neue Seite „Feinabstimmung“ enthält Mikrofon, Klangqualität und Verarbeitung.</li>
+<li>Windows: Verarbeitete Aufnahmen behalten ihre Klangqualität, statt immer mit 96 kbps gespeichert zu werden.</li>
+<li>Windows: Der Aktualisieren-Knopf stößt auch noch offene Transkriptionen an, auch nach „Abbrechen“, solange Auto-Transkription an ist.</li>
+<li>Windows und Android: Die Online-Anbieter mit Gratis-Tarif stehen in den Listen zuerst.</li>
+<li>Windows: Deepgram bekommt mit jeder Anfrage gesagt, das Audio nicht zur Verbesserung der Modelle zu nutzen.</li>
+<li>Android: Aufnahmen werden immer als .m4a gespeichert. Das Format Opus entfällt, weil Jotter für Windows es nicht verarbeiten kann; vorhandene Opus-Aufnahmen lassen sich weiter abspielen.</li>
+<li>Android: Die Klangqualität „Niedrig“ nutzt 96 statt 64 kbps.</li>
+<li>Android: Beim Aufnehmen verwirft ein umrandeter Mülleimer die Aufnahme statt des X.</li>
+<li>Android: Auf Tablets hat die Sortierung oben wieder einen eigenen Knopf.</li>
+<li>Android: Der Schalter „Bearbeitete Aufnahmen zurück auf die Uhr“ ist weg. Eine Uhr, die ihre Aufnahmen behält („Nach Sync löschen“ an der Uhr aus), bekommt bearbeitetes Audio jetzt von selbst, wie Titel und Transkript.</li>
+</ul>
+<h3>Behoben</h3>
+<ul>
+<li>Windows: Das Speichern eines bearbeiteten Transkripts scheitert nicht mehr, wenn die Datei kurz in Gebrauch ist. Geht es doch nicht, sagt das eine Meldung, und der Text bleibt stehen.</li>
+<li>Android: Auch eine zweite Aufnahme über Widget oder Uhr, die während der Arbeit an der ersten dazukommt, wird jetzt vor dem Transkribieren bearbeitet (Lautstärke, Stille, Klicks).</li>
+<li>Windows: Titel und Korrekturen von Anthropic und den größeren Gemini-Modellen konnten fehlschlagen oder leer zurückkommen.</li>
+</ul>
 <h2>1.2.0-Alpha2 (2026-12-25)</h2>
 <h3>Neu</h3>
 <ul>
