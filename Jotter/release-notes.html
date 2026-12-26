@@ -23,6 +23,26 @@
     <h1 data-i18n="title"></h1>
     <p class="note" data-i18n="intro"></p>
     <div class="l-en">
+<h2>1.2.1-Alpha2 (2026-12-26)</h2>
+<h3>New</h3>
+<ul>
+<li>Windows and Android: when Google Gemini has no credit left, Jotter explains it in plain words, with the steps to the free tier and a link to Google AI Studio.</li>
+</ul>
+<h3>Changed</h3>
+<ul>
+<li>Windows: a recording saved while others are being transcribed goes to Google Drive when it is finished, with its transcript and title, not first as recorded.</li>
+<li>Android: when a recording does not start in stereo with a microphone twice in a row, Jotter remembers it and records in mono with it right away.</li>
+<li>Windows and Android: Re-transcribe first does the audio processing that is switched on but missing on this recording, for example Trim silence. Recordings you restored stay as they are, and so do those that could not be restored afterwards.</li>
+<li>Windows and Android: the click filter also takes out the pop a watch's microphone makes as a recording starts, so the silence before the first word is trimmed there too.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>Windows and Android: after choosing another folder for the recordings, Jotter gets all notes from Google Drive into it. On Android the new folder stayed empty, and the notes on Drive could end up in the trash.</li>
+<li>Windows and Android: &quot;Save transcripts as Google Docs&quot; stays off once you switch it off, also when you deleted the folder &quot;Transcripts&quot; on Google Drive by hand.</li>
+<li>Windows: recordings from a watch get their silence trimmed and their thumps removed again; both were left out lately.</li>
+<li>Windows and Android: &quot;Delete old recordings&quot; waits until the setting on Google Drive could be read again. Before, it could go by an older one.</li>
+<li>Windows and Android: when a transcript is deleted first and its recording later, the Google Doc now goes to the trash too.</li>
+</ul>
 <h2>1.2.1-Alpha1 (2026-12-25)</h2>
 <h3>New</h3>
 <ul>
@@ -320,6 +340,26 @@
 </ul>
     </div>
     <div class="l-de">
+<h2>1.2.1-Alpha2 (2026-12-26)</h2>
+<h3>Neu</h3>
+<ul>
+<li>Windows und Android: Hat Google Gemini kein Guthaben mehr, erklärt Jotter das in einfachen Worten, mit den Schritten zum Gratis-Tarif und einem Link zu Google AI Studio.</li>
+</ul>
+<h3>Geändert</h3>
+<ul>
+<li>Windows: Eine Aufnahme, die gespeichert wird, während andere transkribiert werden, geht erst fertig nach Google Drive, mit Transkript und Titel, nicht zuerst so, wie sie aufgenommen wurde.</li>
+<li>Android: Startet eine Aufnahme mit einem Mikrofon zweimal nacheinander nicht in Stereo, merkt sich Jotter das und nimmt damit gleich in Mono auf.</li>
+<li>Windows und Android: Retranskribieren holt zuerst die Audioverarbeitung nach, die eingeschaltet ist, bei dieser Aufnahme aber fehlt, zum Beispiel das Kürzen der Stille. Wiederhergestellte Aufnahmen bleiben, wie sie sind, ebenso solche, die sich danach nicht wiederherstellen ließen.</li>
+<li>Windows und Android: Der Klickfilter entfernt auch den Klick, mit dem das Mikrofon der Uhr am Anfang einer Aufnahme angeht; so wird auch dort die Stille vor dem ersten Wort gekürzt.</li>
+</ul>
+<h3>Behoben</h3>
+<ul>
+<li>Windows und Android: Nach der Wahl eines anderen Ordners für die Aufnahmen holt Jotter alle Notizen aus Google Drive dorthin. Auf Android blieb der neue Ordner leer, und die Notizen auf Drive konnten im Papierkorb landen.</li>
+<li>Windows und Android: „Transkripte als Google Docs ablegen“ bleibt nach dem Ausschalten aus, auch wenn du den Ordner „Transcripts“ auf Google Drive von Hand gelöscht hast.</li>
+<li>Windows: Bei Aufnahmen von der Uhr wird die Stille wieder gekürzt und Klicks werden wieder entfernt; beides blieb zuletzt aus.</li>
+<li>Windows und Android: „Alte Aufnahmen löschen“ wartet, bis die Einstellung auf Google Drive wieder gelesen werden konnte. Vorher konnte es nach einem älteren Stand gehen.</li>
+<li>Windows und Android: Wird erst das Transkript und später die Aufnahme gelöscht, kommt jetzt auch das zugehörige Google-Dokument in den Papierkorb.</li>
+</ul>
 <h2>1.2.1-Alpha1 (2026-12-25)</h2>
 <h3>Neu</h3>
 <ul>
