@@ -15,7 +15,7 @@
 .gallery .watch img{max-width:220px;border-radius:50%;border:8px solid #1c1f27;box-shadow:0 0 0 1px var(--line)}
 .gallery figcaption{color:var(--muted);font-size:.85rem;margin-top:10px}
 .gallery.watches{grid-template-columns:repeat(5,1fr)}
-@media (max-width:760px){.gallery.watches{grid-template-columns:repeat(2,1fr)}.watches figure:last-child{grid-column:1/-1}.gallery{grid-template-columns:repeat(2,1fr);gap:14px}.gallery .phone img{border-radius:16px}}
+@media (max-width:760px){.gallery.watches{grid-template-columns:repeat(2,1fr)}.gallery figure:nth-child(n+3){display:none}.gallery{grid-template-columns:repeat(2,1fr);gap:14px}.gallery .phone img{border-radius:16px}}
 .features{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
 </style>
 </head>
@@ -31,7 +31,6 @@
     <div class="btns">
       <span class="btn disabled" role="link" aria-disabled="true"><span data-i18n="dlA"></span><small data-i18n="soon"></small></span>
       <span class="btn disabled" role="link" aria-disabled="true"><span data-i18n="dlW"></span><small data-i18n="soon"></small></span>
-      <a class="btn ghost" href="https://github.com/Zytrel/Jotter" data-i18n="src"></a>
     </div>
   </section>
   <h2 class="sec" data-i18n="phoneH"></h2>
@@ -65,7 +64,7 @@
 <footer><div class="wrap"><span>&copy; PJI-Soft</span><a href="../../impressum.html" data-i18n="legal"></a></div></footer>
 <script>
 window.T={
- en:{legal:"Legal notice",back:"&larr; Jotter for Windows",h1:"Jotter for Android and Wear OS",src:"View on GitHub",featuresLabel:"Features",
+ en:{legal:"Legal notice",back:"&larr; Jotter for Windows",h1:"Jotter for Android and Wear OS",featuresLabel:"Features",
  lead:"Record on your phone or watch, get a transcript with a fitting title, and find the same notes on your PC.",
  dlA:"Download for Android",dlW:"Download for Wear OS",soon:"Coming soon",
  phoneH:"On the phone",phoneP:"All notes in one list, with transcript, player and a gold record button.",
@@ -79,7 +78,7 @@ window.T={
  f5h:"In step with your PC",f5p:"Optional Google Drive sync uses the same Jotter folder as the Windows app.",
  f6h:"From the wrist",f6p:"Record, pause, discard and save, from the app or a tile. Read titles and transcripts and play recordings on the watch.",
  disc:"Both apps are alpha software: provided free of charge, as is, without warranty. Screenshots show made-up demo notes."},
- de:{legal:"Impressum",back:"&larr; Jotter für Windows",h1:"Jotter für Android und Wear OS",src:"Auf GitHub ansehen",featuresLabel:"Funktionen",
+ de:{legal:"Impressum",back:"&larr; Jotter für Windows",h1:"Jotter für Android und Wear OS",featuresLabel:"Funktionen",
  lead:"Mit Handy oder Uhr aufnehmen, ein Transkript mit passendem Titel bekommen und dieselben Notizen am PC wiederfinden.",
  dlA:"Download für Android",dlW:"Download für Wear OS",soon:"Bald verfügbar",
  phoneH:"Auf dem Handy",phoneP:"Alle Notizen in einer Liste, mit Transkript, Player und goldenem Aufnahmeknopf.",
