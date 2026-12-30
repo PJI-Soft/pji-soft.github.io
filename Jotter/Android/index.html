@@ -14,8 +14,9 @@
 .gallery .phone img{border-radius:24px}
 .gallery .watch img{max-width:220px;border-radius:50%;border:8px solid #1c1f27;box-shadow:0 0 0 1px var(--line)}
 .gallery figcaption{color:var(--muted);font-size:.85rem;margin-top:10px}
+.gallery.phones{grid-template-columns:repeat(3,minmax(0,260px));justify-content:center}
 .gallery.watches{grid-template-columns:repeat(5,1fr)}
-@media (max-width:760px){.gallery.watches{grid-template-columns:repeat(2,1fr)}.gallery figure:nth-child(n+3){display:none}.gallery{grid-template-columns:repeat(2,1fr);gap:14px}.gallery .phone img{border-radius:16px}}
+@media (max-width:760px){.gallery.watches,.gallery.phones{grid-template-columns:repeat(2,1fr)}.gallery figure:nth-child(n+3){display:none}.gallery{grid-template-columns:repeat(2,1fr);gap:14px}.gallery .phone img{border-radius:16px}}
 .features{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
 </style>
 </head>
@@ -35,11 +36,10 @@
   </section>
   <h2 class="sec" data-i18n="phoneH"></h2>
   <p class="sub" data-i18n="phoneP"></p>
-  <section class="gallery">
+  <section class="gallery phones">
     <figure class="phone"><img class="l-en" src="img/phone-list.png" alt="" loading="lazy"><img class="l-de" src="img/phone-list.de.png" alt="" loading="lazy"><figcaption data-i18n="c_list"></figcaption></figure>
     <figure class="phone"><img class="l-en" src="img/phone-note.png" alt="" loading="lazy"><img class="l-de" src="img/phone-note.de.png" alt="" loading="lazy"><figcaption data-i18n="c_note"></figcaption></figure>
     <figure class="phone"><img class="l-en" src="img/phone-record.png" alt="" loading="lazy"><img class="l-de" src="img/phone-record.de.png" alt="" loading="lazy"><figcaption data-i18n="c_record"></figcaption></figure>
-    <figure class="phone"><img class="l-en" src="img/phone-menu.png" alt="" loading="lazy"><img class="l-de" src="img/phone-menu.de.png" alt="" loading="lazy"><figcaption data-i18n="c_menu"></figcaption></figure>
   </section>
   <h2 class="sec" data-i18n="watchH"></h2>
   <p class="sub" data-i18n="watchP"></p>
@@ -69,7 +69,7 @@ window.T={
  dlA:"Download for Android",dlW:"Download for Wear OS",soon:"Coming soon",
  phoneH:"On the phone",phoneP:"All notes in one list, with transcript, player and a gold record button.",
  watchH:"On the watch",watchP:"Record on your wrist. The watch hands the recording to your phone, which does the rest.",
- c_list:"Note list",c_note:"Transcript and player",c_record:"Recording",c_menu:"Share",
+ c_list:"Note list",c_note:"Transcript and player",c_record:"Recording",
  w_home:"Record button",w_record:"Recording",w_list:"Note list",w_note:"Player",w_transcript:"Transcript",
  f1h:"Transcription your way",f1p:"On the phone itself (NVIDIA Parakeet v3, 64-bit phones, no audio leaves the device) or through an online service of your choice.",
  f2h:"Player and editing",f2p:"Waveform player with 5-second jumps and speed, editable transcript, the passage you hear is marked.",
@@ -83,7 +83,7 @@ window.T={
  dlA:"Download für Android",dlW:"Download für Wear OS",soon:"Bald verfügbar",
  phoneH:"Auf dem Handy",phoneP:"Alle Notizen in einer Liste, mit Transkript, Player und goldenem Aufnahmeknopf.",
  watchH:"Auf der Uhr",watchP:"Am Handgelenk aufnehmen. Die Uhr übergibt die Aufnahme ans Handy, das den Rest erledigt.",
- c_list:"Notizliste",c_note:"Transkript und Player",c_record:"Aufnahme",c_menu:"Teilen",
+ c_list:"Notizliste",c_note:"Transkript und Player",c_record:"Aufnahme",
  w_home:"Aufnahmeknopf",w_record:"Aufnahme",w_list:"Notizliste",w_note:"Player",w_transcript:"Transkript",
  f1h:"Transkription nach Wahl",f1p:"Direkt auf dem Handy (NVIDIA Parakeet v3, 64-Bit-Geräte, kein Ton verlässt das Gerät) oder über einen Online-Dienst deiner Wahl.",
  f2h:"Anhören und bearbeiten",f2p:"Wellenform-Player mit 5-Sekunden-Sprüngen und Tempo, bearbeitbares Transkript, die gehörte Stelle ist markiert.",
