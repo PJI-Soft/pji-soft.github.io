@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jotter for Android and Wear OS – PJI-Soft</title>
+<link rel="stylesheet" href="../../assets/style.css?v=4">
+<style>
+.sec{font-size:1.4rem;padding-top:28px;margin-bottom:6px}
+.sub{color:var(--muted);max-width:40em;margin-bottom:22px}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding-bottom:16px}
+.gallery figure{text-align:center;min-width:0}
+.gallery img{width:100%;height:auto;margin:0 auto;border:1px solid var(--line)}
+.gallery .phone img{border-radius:24px}
+.gallery .watch img{max-width:220px;border-radius:50%;border:8px solid #1c1f27;box-shadow:0 0 0 1px var(--line)}
+.gallery figcaption{color:var(--muted);font-size:.85rem;margin-top:10px}
+.gallery.phones{grid-template-columns:repeat(3,minmax(0,260px));justify-content:center}
+.gallery.watches{grid-template-columns:repeat(5,1fr)}
+@media (max-width:760px){.gallery.watches,.gallery.phones{grid-template-columns:repeat(2,1fr)}.gallery figure:nth-child(n+3){display:none}.gallery{grid-template-columns:repeat(2,1fr);gap:14px}.gallery .phone img{border-radius:16px}}
+.features{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+</style>
+</head>
+<body>
+<header><div class="wrap bar"><a class="brand" href="../../" style="text-decoration:none;color:inherit"><span>PJI</span>-Soft</a>
+  <div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en">EN</button><button type="button" data-lang="de">DE</button></div></div></header>
+<main class="wrap">
+  <a class="back" href="../" data-i18n="back"></a>
+  <section class="sub-hero jotter">
+    <div class="icon logo" aria-hidden="true"><img src="../assets/img/jotter-icon.png" alt=""></div>
+    <h1 data-i18n="h1"></h1>
+    <p class="lead" data-i18n="lead"></p>
+    <div class="btns">
+      <span class="btn disabled" role="link" aria-disabled="true"><span data-i18n="dlA"></span><small data-i18n="soon"></small></span>
+      <span class="btn disabled" role="link" aria-disabled="true"><span data-i18n="dlW"></span><small data-i18n="soon"></small></span>
+    </div>
+  </section>
+  <h2 class="sec" data-i18n="phoneH"></h2>
+  <p class="sub" data-i18n="phoneP"></p>
+  <section class="gallery phones">
+    <figure class="phone"><img class="l-en" src="img/phone-list.png" alt="" loading="lazy"><img class="l-de" src="img/phone-list.de.png" alt="" loading="lazy"><figcaption data-i18n="c_list"></figcaption></figure>
+    <figure class="phone"><img class="l-en" src="img/phone-note.png" alt="" loading="lazy"><img class="l-de" src="img/phone-note.de.png" alt="" loading="lazy"><figcaption data-i18n="c_note"></figcaption></figure>
+    <figure class="phone"><img class="l-en" src="img/phone-record.png" alt="" loading="lazy"><img class="l-de" src="img/phone-record.de.png" alt="" loading="lazy"><figcaption data-i18n="c_record"></figcaption></figure>
+  </section>
+  <h2 class="sec" data-i18n="watchH"></h2>
+  <p class="sub" data-i18n="watchP"></p>
+  <section class="gallery watches">
+    <figure class="watch"><img class="l-en" src="img/wear-home.png" alt="" loading="lazy"><img class="l-de" src="img/wear-home.de.png" alt="" loading="lazy"><figcaption data-i18n="w_home"></figcaption></figure>
+    <figure class="watch"><img class="l-en" src="img/wear-record.png" alt="" loading="lazy"><img class="l-de" src="img/wear-record.de.png" alt="" loading="lazy"><figcaption data-i18n="w_record"></figcaption></figure>
+    <figure class="watch"><img class="l-en" src="img/wear-list.png" alt="" loading="lazy"><img class="l-de" src="img/wear-list.de.png" alt="" loading="lazy"><figcaption data-i18n="w_list"></figcaption></figure>
+    <figure class="watch"><img class="l-en" src="img/wear-note.png" alt="" loading="lazy"><img class="l-de" src="img/wear-note.de.png" alt="" loading="lazy"><figcaption data-i18n="w_note"></figcaption></figure>
+    <figure class="watch"><img class="l-en" src="img/wear-transcript.png" alt="" loading="lazy"><img class="l-de" src="img/wear-transcript.de.png" alt="" loading="lazy"><figcaption data-i18n="w_transcript"></figcaption></figure>
+  </section>
+  <h2 class="sec" data-i18n="featuresLabel"></h2>
+  <section class="features jotter" data-i18n-aria="featuresLabel">
+    <article class="card"><h3 data-i18n="f1h"></h3><p data-i18n="f1p"></p></article>
+    <article class="card"><h3 data-i18n="f2h"></h3><p data-i18n="f2p"></p></article>
+    <article class="card"><h3 data-i18n="f3h"></h3><p data-i18n="f3p"></p></article>
+    <article class="card"><h3 data-i18n="f4h"></h3><p data-i18n="f4p"></p></article>
+    <article class="card"><h3 data-i18n="f5h"></h3><p data-i18n="f5p"></p></article>
+    <article class="card"><h3 data-i18n="f6h"></h3><p data-i18n="f6p"></p></article>
+  </section>
+  <p class="note disc" data-i18n="disc" style="margin:0 0 56px"></p>
+</main>
+<footer><div class="wrap"><span>&copy; PJI-Soft</span><a href="../../impressum.html" data-i18n="legal"></a></div></footer>
+<script>
+window.T={
+ en:{legal:"Legal notice",back:"&larr; Jotter for Windows",h1:"Jotter for Android and Wear OS",featuresLabel:"Features",
+ lead:"Record on your phone or watch, get a transcript with a fitting title, and find the same notes on your PC.",
+ dlA:"Download for Android",dlW:"Download for Wear OS",soon:"Coming soon",
+ phoneH:"On the phone",phoneP:"All notes in one list, with transcript, player and a gold record button.",
+ watchH:"On the watch",watchP:"Record on your wrist. The watch hands the recording to your phone, which does the rest.",
+ c_list:"Note list",c_note:"Transcript and player",c_record:"Recording",
+ w_home:"Record button",w_record:"Recording",w_list:"Note list",w_note:"Player",w_transcript:"Transcript",
+ f1h:"Transcription your way",f1p:"On the phone itself (NVIDIA Parakeet v3, 64-bit phones, no audio leaves the device) or through an online service of your choice.",
+ f2h:"Player and editing",f2p:"Waveform player with 5-second jumps and speed, editable transcript, the passage you hear is marked.",
+ f3h:"Better audio",f3p:"Remove noise, turn down clicks, trim silence and normalize volume, with the original kept if you like.",
+ f4h:"Widgets and sharing",f4p:"Record from the home screen widget, share a note as text or audio, add audio files from other apps.",
+ f5h:"In step with your PC",f5p:"Optional Google Drive sync uses the same Jotter folder as the Windows app.",
+ f6h:"From the wrist",f6p:"Record, pause, discard and save, from the app or a tile. Read titles and transcripts and play recordings on the watch.",
+ disc:"Both apps are alpha software: provided free of charge, as is, without warranty. Screenshots show made-up demo notes."},
+ de:{legal:"Impressum",back:"&larr; Jotter für Windows",h1:"Jotter für Android und Wear OS",featuresLabel:"Funktionen",
+ lead:"Mit Handy oder Uhr aufnehmen, ein Transkript mit passendem Titel bekommen und dieselben Notizen am PC wiederfinden.",
+ dlA:"Download für Android",dlW:"Download für Wear OS",soon:"Bald verfügbar",
+ phoneH:"Auf dem Handy",phoneP:"Alle Notizen in einer Liste, mit Transkript, Player und goldenem Aufnahmeknopf.",
+ watchH:"Auf der Uhr",watchP:"Am Handgelenk aufnehmen. Die Uhr übergibt die Aufnahme ans Handy, das den Rest erledigt.",
+ c_list:"Notizliste",c_note:"Transkript und Player",c_record:"Aufnahme",
+ w_home:"Aufnahmeknopf",w_record:"Aufnahme",w_list:"Notizliste",w_note:"Player",w_transcript:"Transkript",
+ f1h:"Transkription nach Wahl",f1p:"Direkt auf dem Handy (NVIDIA Parakeet v3, 64-Bit-Geräte, kein Ton verlässt das Gerät) oder über einen Online-Dienst deiner Wahl.",
+ f2h:"Anhören und bearbeiten",f2p:"Wellenform-Player mit 5-Sekunden-Sprüngen und Tempo, bearbeitbares Transkript, die gehörte Stelle ist markiert.",
+ f3h:"Besserer Ton",f3p:"Rauschen entfernen, Klicks dämpfen, Stille kürzen und Lautstärke angleichen, auf Wunsch bleibt das Original erhalten.",
+ f4h:"Widgets und Teilen",f4p:"Per Widget vom Startbildschirm aufnehmen, Notizen als Text oder Audio teilen, Audiodateien aus anderen Apps hinzufügen.",
+ f5h:"Im Gleichschritt mit dem PC",f5p:"Der optionale Google-Drive-Abgleich nutzt denselben Ordner Jotter wie die Windows-App.",
+ f6h:"Vom Handgelenk",f6p:"Aufnehmen, pausieren, verwerfen und speichern, per App oder Kachel. Titel und Transkripte lesen und Aufnahmen auf der Uhr abspielen.",
+ disc:"Beide Apps sind Alpha-Software: unentgeltlich, ohne Gewähr, Nutzung auf eigene Gefahr. Die Screenshots zeigen erfundene Beispielnotizen."}
+};
+</script>
+<script src="../../assets/lang.js?v=2"></script>
+</body>
+</html>
