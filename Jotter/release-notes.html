@@ -23,6 +23,51 @@
     <h1 data-i18n="title"></h1>
     <p class="note" data-i18n="intro"></p>
     <div class="l-en">
+<h2>1.3.0-Alpha1 (2026-12-29)</h2>
+<h3>New</h3>
+<ul>
+<li>Windows and Android: a second style, &quot;Modern&quot;, with notes as cards, in light and dark (on Windows under Settings &gt; General &gt; Style, on Android under Settings, UI Theme). &quot;Classic&quot; stays the default. By Fabloan.</li>
+<li>Android and Watch: four themes in color and one in your own colors (on the phone under Settings, UI Theme). The watch takes over theme and style from the phone, and each widget can have a theme of its own.</li>
+<li>Windows and Android: Parakeet v3 by NVIDIA can be chosen as the local speech model (Settings, Transcription; about 670 MB, 25 European languages). With it the phone can transcribe by itself, and on Windows it is much faster than Whisper on the CPU. By Fabloan.</li>
+<li>Windows and Android: with a local speech model, the text already appears in the open note while it is being transcribed, on Android for longer recordings.</li>
+<li>Android: optional live preview of what is being said while recording, in a language you choose. By Fabloan.</li>
+<li>Windows and Android: add audio files with the button above the list, on Windows also by dropping them on the window, on Android also by sharing them to Jotter from another app. By Fabloan.</li>
+<li>Windows and Android: while a recording plays, the passage being heard is highlighted in the transcript. Local transcripts start a new paragraph after longer pauses in speech. By Fabloan.</li>
+<li>Windows and Android: &quot;Remove noise&quot; turns down hiss, hum and fans, by hand in the open note or for all new recordings. By Fabloan.</li>
+<li>Windows and Android: a deleted recording can be brought back with &quot;Undo&quot; for a few seconds. By Fabloan.</li>
+<li>Windows and Android: the filter &quot;&gt;2m&quot; shows only recordings of 2 minutes or more. By Fabloan.</li>
+<li>Android: swipe a recording in the list to the left to delete it, or to the right for its star. By Fabloan.</li>
+<li>Android: the list widget can show filters and a button that adds audio files (in the settings of the widget).</li>
+<li>Windows and Android: &quot;Use Cloud for long recordings (&gt;2m) only&quot; (Settings) sends only recordings of 2 minutes or more to the online service; shorter ones are transcribed locally.</li>
+<li>Android: with &quot;Use Cloud for Titles&quot; (Settings, Transcription) a provider makes the titles, even when the phone transcribes by itself.</li>
+<li>Windows: Whisper Large v3 can be chosen as the local speech model, for graphics cards from 6 GB. &quot;Benchmark…&quot; (Settings &gt; Transcription) shows how fast each downloaded model is on this PC.</li>
+<li>Windows: &quot;Retranscribe with a stronger model&quot; (Settings &gt; Transcription) improves older transcripts. What you edited stays.</li>
+<li>Windows: the list shows which recording is being processed and which ones are waiting.</li>
+<li>Android and Watch: Jotter looks for new versions by itself and can install them (Settings, Updates), on the watch from Wear OS 4 on.</li>
+</ul>
+<h3>Changed</h3>
+<ul>
+<li>Windows and Android: a new installation asks at the first start how recordings become text. By Fabloan.</li>
+<li>Android: new installations keep recordings in the app's own storage, so no folder has to be chosen. A chosen folder stays. By Fabloan.</li>
+<li>Android: the settings are regrouped, with pages of their own for transcription, storage and sync. By Fabloan.</li>
+<li>Windows: in the tray, recordings are now always transcribed when an online service does it. The tray option only applies to the local model.</li>
+<li>Windows: the record button only shows while a microphone is connected.</li>
+<li>Android: a cloud service now always transcribes right away, also in the background. What the phone does itself (transcription, processing) only starts while the app is open; the recording it is at is finished.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>Windows and Android: a recording that arrives a second time is only removed when the same recording is certain to be kept.</li>
+<li>Windows and Android: changes to a recording are kept, even while it is being transcribed or processed.</li>
+<li>Windows: opening the window while Jotter is still starting no longer leads to an error message.</li>
+<li>Windows and Android: the waveform and what was done to a recording show at once, also after an update of Jotter; for deleted recordings nothing is kept.</li>
+<li>Windows: an automatic update waits until a running transcription is done.</li>
+<li>Windows: the light on the tray icon goes out once all new transcripts were read on another device or deleted.</li>
+<li>Android: an open note shows a finished transcript by itself and can still be played afterwards.</li>
+<li>Android: two recordings with the same name no longer close the app, and each one keeps its own transcript.</li>
+<li>Android: when the audio folder cannot be read for a moment, Jotter says so instead of showing an empty list.</li>
+<li>Android: recordings from the watch or a widget go to Google Drive right away again, also while the phone sleeps; without a network they follow as soon as there is one.</li>
+<li>Watch: long recordings no longer break off on the way between phone and watch while Jotter is not on screen.</li>
+</ul>
 <h2>1.2.1-Alpha2 (2026-12-26)</h2>
 <h3>New</h3>
 <ul>
@@ -340,6 +385,51 @@
 </ul>
     </div>
     <div class="l-de">
+<h2>1.3.0-Alpha1 (2026-12-29)</h2>
+<h3>Neu</h3>
+<ul>
+<li>Windows und Android: Ein zweiter Stil „Modern“ mit Notizen als Karten, hell und dunkel (unter Windows in Einstellungen &gt; Allgemein &gt; Stil, auf Android in Einstellungen, UI Theme). „Classic“ bleibt der Standard. Von Fabloan.</li>
+<li>Android und Uhr: Vier farbige Designs und eines in deinen eigenen Farben (auf dem Handy in Einstellungen, UI Theme). Die Uhr übernimmt Design und Stil vom Handy, jedes Widget kann sein eigenes Design haben.</li>
+<li>Windows und Android: Als lokales Sprachmodell lässt sich Parakeet v3 von NVIDIA wählen (Einstellungen, Transkription; etwa 670 MB, 25 europäische Sprachen). Damit transkribiert auch das Handy selbst, und unter Windows geht es auf der CPU viel schneller als mit Whisper. Von Fabloan.</li>
+<li>Windows und Android: Mit einem lokalen Sprachmodell erscheint der Text schon während der Transkription in der geöffneten Notiz, auf Android bei längeren Aufnahmen.</li>
+<li>Android: Auf Wunsch eine Live-Vorschau des Gesagten beim Aufnehmen, in wählbarer Sprache. Von Fabloan.</li>
+<li>Windows und Android: Audiodateien lassen sich mit dem Knopf über der Liste hinzufügen, unter Windows auch auf das Fenster ziehen, auf Android auch aus anderen Apps an Jotter teilen. Von Fabloan.</li>
+<li>Windows und Android: Beim Abspielen ist die gerade gehörte Stelle im Transkript hervorgehoben. Lokale Transkripte beginnen nach längeren Sprechpausen einen neuen Absatz. Von Fabloan.</li>
+<li>Windows und Android: „Rauschen entfernen“ dämpft Rauschen, Brummen und Lüfter, von Hand in der geöffneten Notiz oder bei allen neuen Aufnahmen. Von Fabloan.</li>
+<li>Windows und Android: Eine gelöschte Aufnahme lässt sich einige Sekunden lang mit „Rückgängig“ zurückholen. Von Fabloan.</li>
+<li>Windows und Android: Der Filter „&gt;2m“ zeigt nur Aufnahmen ab 2 Minuten. Von Fabloan.</li>
+<li>Android: Wische eine Aufnahme in der Liste nach links, um sie zu löschen, oder nach rechts für den Stern. Von Fabloan.</li>
+<li>Android: Das Listen-Widget kann Filter und einen Knopf zum Hinzufügen von Audiodateien zeigen (in den Einstellungen des Widgets).</li>
+<li>Windows und Android: „Cloud nur für lange Aufnahmen (&gt;2m) nutzen“ (Einstellungen) schickt nur Aufnahmen ab 2 Minuten an den Online-Dienst, kürzere werden lokal transkribiert.</li>
+<li>Android: Mit „Cloud für Titel nutzen“ (Einstellungen, Transkription) kommen die Titel von einem Anbieter, auch wenn das Handy selbst transkribiert.</li>
+<li>Windows: Als lokales Sprachmodell lässt sich Whisper Large v3 wählen, für Grafikkarten ab 6 GB. „Benchmark…“ (Einstellungen &gt; Transkription) zeigt, wie schnell jedes geladene Modell auf diesem PC ist.</li>
+<li>Windows: „Mit einem stärkeren Modell neu transkribieren“ (Einstellungen &gt; Transkription) verbessert ältere Transkripte. Was du bearbeitet hast, bleibt.</li>
+<li>Windows: Die Liste zeigt, welche Aufnahme gerade verarbeitet wird und welche warten.</li>
+<li>Android und Uhr: Jotter sucht selbst nach neuen Versionen und kann sie installieren (Einstellungen, Updates), auf der Uhr ab Wear OS 4.</li>
+</ul>
+<h3>Geändert</h3>
+<ul>
+<li>Windows und Android: Eine neue Installation fragt beim ersten Start, wie Aufnahmen zu Text werden. Von Fabloan.</li>
+<li>Android: Neue Installationen behalten Aufnahmen im Speicher der App, ein Ordner muss nicht mehr gewählt werden. Ein gewählter Ordner bleibt. Von Fabloan.</li>
+<li>Android: Die Einstellungen sind neu gegliedert, mit eigenen Seiten für Transkription, Speicher und Abgleich. Von Fabloan.</li>
+<li>Windows: Im Tray werden Aufnahmen jetzt immer transkribiert, wenn ein Online-Dienst das übernimmt. Die Tray-Option gilt nur noch für das lokale Modell.</li>
+<li>Windows: Der Aufnahmeknopf ist nur da, solange ein Mikrofon angeschlossen ist.</li>
+<li>Android: Ein Clouddienst transkribiert jetzt immer sofort, auch im Hintergrund. Was das Handy selbst macht (Transkription, Verarbeitung), beginnt nur bei geöffneter App; die laufende Aufnahme wird fertig.</li>
+</ul>
+<h3>Behoben</h3>
+<ul>
+<li>Windows und Android: Eine Aufnahme, die ein zweites Mal ankommt, wird nur noch entfernt, wenn dieselbe Aufnahme sicher erhalten bleibt.</li>
+<li>Windows und Android: Änderungen an einer Aufnahme bleiben erhalten, auch wenn sie gerade transkribiert oder verarbeitet wird.</li>
+<li>Windows: Das Fenster zu öffnen, während Jotter noch startet, führt nicht mehr zu einer Fehlermeldung.</li>
+<li>Windows und Android: Wellenform und Bearbeitungsstatus einer Aufnahme sind sofort da, auch nach einem Update von Jotter; von gelöschten Aufnahmen bleibt nichts zurück.</li>
+<li>Windows: Ein automatisches Update wartet, bis eine laufende Transkription fertig ist.</li>
+<li>Windows: Das Licht am Tray-Symbol geht aus, sobald alle neuen Transkripte auf einem anderen Gerät gelesen oder gelöscht wurden.</li>
+<li>Android: Eine geöffnete Notiz zeigt ein fertiges Transkript von selbst und lässt sich danach weiter abspielen.</li>
+<li>Android: Zwei Aufnahmen mit gleichem Namen beenden die App nicht mehr, und jede behält ihr eigenes Transkript.</li>
+<li>Android: Lässt sich der Audio-Ordner gerade nicht lesen, sagt Jotter das, statt eine leere Liste zu zeigen.</li>
+<li>Android: Aufnahmen von der Uhr oder aus einem Widget gehen wieder sofort nach Google Drive, auch wenn das Handy schläft; ohne Netz folgen sie, sobald es wieder da ist.</li>
+<li>Uhr: Lange Aufnahmen brechen auf dem Weg zwischen Handy und Uhr nicht mehr ab, während Jotter nicht auf dem Bildschirm ist.</li>
+</ul>
 <h2>1.2.1-Alpha2 (2026-12-26)</h2>
 <h3>Neu</h3>
 <ul>

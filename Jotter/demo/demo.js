@@ -5,7 +5,7 @@ const root=document.getElementById("jotter-demo");
 if(!root)return;
 
 const S={
- en:{search:"Search notes and transcripts",head:"AUDIO NOTES",unread:"Unread {0}",starOnly:"Show starred notes only",today:"Today",yesterday:"Yesterday",month:"This month",year:"This year",older:"Older",
+ en:{search:"Search notes and transcripts",head:"AUDIO NOTES",unread:"Unread {0}",starOnly:"Show starred notes only",long:"Recordings of 2 minutes or more",add:"Add audio files",denoise:"Remove noise",denoised:"Noise removed",today:"Today",yesterday:"Yesterday",month:"This month",year:"This year",older:"Older",
   retr:"Re-transcribe",del:"Delete",delQ:"Move “{0}” to the Recycle Bin?",delYes:"Move to Recycle Bin",cancel:"Cancel",dont:"Don't ask again",starred:"This note is starred. Remove the star to delete it.",
   norm:"Normalize volume",normed:"Volume normalized",save:"Save changes",proc:"Processing: off",procOn:"Transcribing {0}",auto:"Auto-transcribe",folder:"C:\\Voice Notes",
   recording:"Recording…",paused:"Paused",newRec:"New recording",discard:"Discard this recording? It cannot be restored.",discardYes:"Discard",none:"No notes found",empty:"No note selected",
@@ -13,7 +13,7 @@ const S={
   theme:"Light or dark",settings:"Settings",info:"Info",play:"Play or pause",speed:"Playback speed",mic:"Start recording",pause:"Pause or resume",stop:"Stop and save",
   hint:"Interactive demo with made-up notes. Playback is silent, the microphone is not used.",reset:"Reset demo",label:"Interactive demo of the Jotter window",
   newTitle:"A new idea",newText:"This note was made in the demo. In the real app Whisper writes down what you said, right on your computer, and a small local model gives it a short title."},
- de:{search:"Notizen und Transkripte durchsuchen",head:"AUDIO NOTES",unread:"Ungelesen {0}",starOnly:"Nur Notizen mit Stern anzeigen",today:"Heute",yesterday:"Gestern",month:"Dieser Monat",year:"Dieses Jahr",older:"Älter",
+ de:{search:"Notizen und Transkripte durchsuchen",head:"AUDIO NOTES",unread:"Ungelesen {0}",starOnly:"Nur Notizen mit Stern anzeigen",long:"Aufnahmen ab 2 Minuten",add:"Audiodateien hinzufügen",denoise:"Rauschen entfernen",denoised:"Rauschen entfernt",today:"Heute",yesterday:"Gestern",month:"Dieser Monat",year:"Dieses Jahr",older:"Älter",
   retr:"Retranskribieren",del:"Löschen",delQ:"„{0}“ in den Papierkorb verschieben?",delYes:"In den Papierkorb",cancel:"Abbrechen",dont:"Nicht mehr fragen",starred:"Diese Notiz hat einen Stern. Zum Löschen zuerst den Stern entfernen.",
   norm:"Lautstärke normalisieren",normed:"Lautstärke normalisiert",save:"Änderungen speichern",proc:"Verarbeitung: aus",procOn:"Transkribiere {0}",auto:"Auto-Transkription",folder:"C:\\Sprachnotizen",
   recording:"Aufnahme läuft…",paused:"Pausiert",newRec:"Neue Aufnahme",discard:"Diese Aufnahme verwerfen? Sie kann nicht wiederhergestellt werden.",discardYes:"Verwerfen",none:"Keine Notizen gefunden",empty:"Keine Notiz ausgewählt",
@@ -29,10 +29,10 @@ const DATA=()=>[
  ["today","2026-12-25","07:52",18,0,1,["Idea for the team newsletter","A short column where someone shows one tool that saves them time. Start with the shortcut (“short cut”?) list, and ask Sam whether they want to write the first one."],["Idee für den Team-Newsletter","Eine kurze Rubrik, in der jemand ein Werkzeug zeigt, das Zeit spart. Mit den Tastenkürzeln („Tasten Kürze“?) anfangen und Sam fragen, ob die erste Folge von Sam kommen kann."]],
  ["yesterday","2026-12-24","18:40",31,0,1,["Packing list for the trip","Passport, the charger for the watch, two warm sweaters, the rain jacket and the small camera. Print the train tickets, just in case."],["Packliste für die Reise","Reisepass, das Ladegerät für die Uhr, zwei warme Pullover, die Regenjacke und die kleine Kamera. Die Zugtickets zur Sicherheit ausdrucken."]],
  ["month","2026-12-17","19:30",17,1,0,["Book recommendation","The novel about the lighthouse keeper that was mentioned at dinner. Look for it at the library first."],["Buchempfehlung","Der Roman über den Leuchtturmwärter, von dem beim Abendessen die Rede war. Erst in der Bücherei danach schauen."]],
- ["month","2026-12-15","09:05",42,0,0,["Meeting prep Monday","Collect the open questions, bring the numbers from last week and suggest a shorter agenda. Thirty minutes should be enough."],["Vorbereitung Montagsmeeting","Offene Fragen sammeln, die Zahlen der letzten Woche mitbringen und eine kürzere Tagesordnung vorschlagen. Dreißig Minuten sollten reichen."]],
+ ["month","2026-12-15","09:05",142,0,0,["Meeting prep Monday","Collect the open questions, bring the numbers from last week and suggest a shorter agenda. Thirty minutes should be enough."],["Vorbereitung Montagsmeeting","Offene Fragen sammeln, die Zahlen der letzten Woche mitbringen und eine kürzere Tagesordnung vorschlagen. Dreißig Minuten sollten reichen."]],
  ["year","2026-10-14","08:32",12,0,0,["Grocery list for the weekend","Eggs, oat milk, lemons, fresh basil, bread from the corner bakery."],["Einkaufsliste fürs Wochenende","Eier, Hafermilch, Zitronen, frisches Basilikum, Brot vom Bäcker an der Ecke."]],
  ["older","2025-11-02","11:00",27,0,0,["Ideas for the garden","A raised bed next to the shed, strawberries along the fence, and finally a water barrel under the gutter."],["Ideen für den Garten","Ein Hochbeet neben dem Schuppen, Erdbeeren am Zaun entlang und endlich eine Regentonne unter die Dachrinne."]]
-].map((d,i)=>({id:i,group:d[0],date:d[1],time:d[2],secs:d[3],star:!!d[4],unread:!!d[5],norm:false,pending:false,en:{title:d[6][0],text:d[6][1]},de:{title:d[7][0],text:d[7][1]}}));
+].map((d,i)=>({id:i,group:d[0],date:d[1],time:d[2],secs:d[3],star:!!d[4],unread:!!d[5],norm:false,clean:false,pending:false,en:{title:d[6][0],text:d[6][1]},de:{title:d[7][0],text:d[7][1]}}));
 
 const svg=(d,w,h,vw,vh,extra)=>`<svg width="${w}" height="${h}" viewBox="0 0 ${vw} ${vh}" aria-hidden="true"${extra||""}><path d="${d}"/></svg>`;
 const STAR="M12,2 L15.09,8.63 L22,9.24 L16.54,13.97 L18.18,21 L12,17.27 L5.82,21 L7.46,13.97 L2,9.24 L9.19,8.63 Z";
@@ -43,6 +43,7 @@ const MOON="M13.5,9.6 A6,6 0 0 1 6.4,2.5 A6,6 0 1 0 13.5,9.6 Z";
 const SKIP="M12,4 A8,8 0 1 1 5.07,8 M14.4,1.6 L12,4 L14.4,6.4";
 const PLAY="M1,0 L15,9 L1,18 Z", PAUSE="M0,0 H5 V18 H0 Z M9,0 H14 V18 H9 Z";
 const MIC="M12,14 C13.66,14 14.99,12.66 14.99,11 L15,5 C15,3.34 13.66,2 12,2 C10.34,2 9,3.34 9,5 V11 C9,12.66 10.34,14 12,14 Z M17.3,11 C17.3,14 14.76,16.1 12,16.1 C9.24,16.1 6.7,14 6.7,11 H5 C5,14.41 7.72,17.23 11,17.72 V21 H13 V17.72 C16.28,17.24 19,14.42 19,11 Z";
+const ADD="M1,6.8 V9.5 M4.2,3.5 V12.8 M7.3,5.7 V10.6 M10.4,9 V11.2 M11.5,2.1 V6.7 M9.2,4.4 H13.8";
 const micSvg=(w,h)=>`<svg width="${w}" height="${h}" viewBox="5 2 14 19" aria-hidden="true"><path d="${MIC}"/></svg>`;
 const icon=(root.dataset.icon||"assets/img/jotter-icon.png");
 
@@ -58,7 +59,7 @@ root.innerHTML=`<div class="jd-frame"><div class="jd" role="region">
  <div class="jd-strip" hidden><div></div><div class="bar"><i></i></div></div>
  <div class="jd-main">
   <div class="jd-side">
-   <div class="jd-head"><b></b><span id="jd-count"></span><button class="pill" data-act="fUnread" aria-pressed="false"><i></i><span></span></button><button class="pill star" data-act="fStar" aria-pressed="false">${starSvg(14)}</button></div>
+   <div class="jd-head"><b></b><span id="jd-count"></span><button class="pill" data-act="fUnread" aria-pressed="false"><i></i><span></span></button><button class="pill star" data-act="fStar" aria-pressed="false">${starSvg(14)}</button><button class="pill long" data-act="fLong" aria-pressed="false">&gt;2m</button><button class="add" data-act="add">${svg(ADD,14,14,15,15)}</button></div>
    <div class="jd-list"></div>
    <button class="round rec" data-act="record">${micSvg(18,25)}</button>
   </div>
@@ -111,9 +112,9 @@ function reset(){
 
 function filtered(){
   const words=fold(search.value).split(/\s+/).filter(Boolean);
-  const u=$('[data-act=fUnread]').getAttribute("aria-pressed")==="true",s=$('[data-act=fStar]').getAttribute("aria-pressed")==="true";
+  const u=$('[data-act=fUnread]').getAttribute("aria-pressed")==="true",s=$('[data-act=fStar]').getAttribute("aria-pressed")==="true",l=$('[data-act=fLong]').getAttribute("aria-pressed")==="true";
   return notes.filter(n=>{
-    if(u&&!n.unread||s&&!n.star)return false;
+    if(u&&!n.unread||s&&!n.star||l&&n.secs<120)return false;
     const hay=fold([title(n),n.pending?"":n[lang].text,n.date,n.time].join(" "));
     return words.every(w=>hay.includes(w));
   });
@@ -131,7 +132,9 @@ function renderList(){
   }
   list.innerHTML=h||`<div class="jd-none">${t("none")}</div>`;
   $("#jd-count").textContent=notes.length;
-  $('[data-act=fUnread] span').textContent=t("unread",notes.filter(n=>n.unread).length);
+  const u=notes.filter(n=>n.unread).length,label=$('[data-act=fUnread] span');
+  label.textContent=t("unread",u);
+  const head=$(".jd-head");if(head.scrollWidth>head.clientWidth)label.textContent=u; // like the app: only the number when the row is full
 }
 
 // The transcript; corrections of unclear words get the dotted gold line.
@@ -142,7 +145,7 @@ function renderNote(){
   const n=cur();
   $(".jd-note").hidden=$(".jd-player").hidden=!n;$(".jd-empty").hidden=!!n;
   if(!n)return;
-  $(".jd-meta .mi").innerHTML=`<span>${n.date}</span>·<span>${n.time}</span>·<span>${fmt(n.secs)}</span>·`+(n.norm?`<span>${t("normed")}</span>`:`<button class="norm" data-act="norm">${t("norm")}</button>`);
+  $(".jd-meta .mi").innerHTML=`<span>${n.date}</span>·<span>${n.time}</span>·<span>${fmt(n.secs)}</span>·`+(n.clean?`<span>${t("denoised")}</span>`:`<button class="norm" data-act="denoise">${t("denoise")}</button>`)+"·"+(n.norm?`<span>${t("normed")}</span>`:`<button class="norm" data-act="norm">${t("norm")}</button>`);
   titleEl.textContent=title(n);titleEl.contentEditable=!n.pending;
   textEl.innerHTML=n.pending?`<span style="color:var(--muted)">${t(auto?"procOn":"waiting",auto?"…":"")}</span>`:textHtml(n[lang].text);
   textEl.contentEditable=!n.pending;
@@ -161,7 +164,7 @@ function render(){
   $('[data-act=auto] span').textContent=x.auto;
   $('[data-act=retr] span').textContent=x.retr;
   root.querySelectorAll(".save").forEach(b=>b.textContent=x.save);
-  const names={back:"back",theme:"theme",settings:"settings",fStar:"starOnly",record:"mic",retr:"retr",delete:"del",play:"play",speed:"speed",info:"info",recDiscard:"discardYes",recPause:"pause",recStop:"stop"};
+  const names={back:"back",theme:"theme",settings:"settings",fStar:"starOnly",fLong:"long",add:"add",record:"mic",retr:"retr",delete:"del",play:"play",speed:"speed",info:"info",recDiscard:"discardYes",recPause:"pause",recStop:"stop"};
   for(const a in names){const b=$(`[data-act=${a}]`);b.setAttribute("aria-label",x[names[a]]);b.title=x[names[a]]}
   $('[data-act=theme]').innerHTML=svg(jd.classList.contains("light")?MOON:SUN,16,16,16,16);
   $(".jd-hint span").textContent=x.hint;$('[data-act=reset]').textContent=x.reset;
@@ -233,7 +236,7 @@ function stopRecording(save){
   const secs=Math.max(1,Math.round(rec.secs));rec=null;$(".jd-recpage").hidden=true;
   if(!save){if(!sel&&sel!==0)jd.classList.remove("open");return}
   const id=Math.max(-1,...notes.map(n=>n.id))+1,d=new Date();
-  notes.unshift({id,group:"today",date:"2026-12-25",time:String(d.getHours()).padStart(2,"0")+":"+String(d.getMinutes()).padStart(2,"0"),secs,star:false,unread:false,norm:false,pending:true,
+  notes.unshift({id,group:"today",date:"2026-12-25",time:String(d.getHours()).padStart(2,"0")+":"+String(d.getMinutes()).padStart(2,"0"),secs,star:false,unread:false,norm:false,clean:false,pending:true,
     en:{title:S.en.newTitle,text:S.en.newText},de:{title:S.de.newTitle,text:S.de.newText}});
   search.value="";root.querySelectorAll(".pill").forEach(b=>b.setAttribute("aria-pressed","false"));
   open(id);
@@ -289,7 +292,9 @@ const actions={
   back:()=>{jd.classList.remove("open");playing=false;player()},
   theme:()=>{jd.classList.toggle("light");render();if(rec)drawRec()},
   settings:()=>toast(t("na")),folder:()=>toast(t("na")),
-  fUnread:b=>{press(b);renderList()},fStar:b=>{press(b);renderList()},
+  fUnread:b=>{press(b);renderList()},fStar:b=>{press(b);renderList()},fLong:b=>{press(b);renderList()},
+  add:()=>toast(t("na")),
+  denoise:()=>{cur().clean=true;renderNote()},
   auto:b=>{auto=press(b);const n=notes.find(x=>x.pending);if(auto&&n)transcribe(n);else if(!auto&&busy){clearInterval(busy.timer);busy=null;$(".jd-strip").hidden=true;lights(false);$("#jd-proc").textContent=t("proc")}renderNote()},
   star:(b,n)=>{n.star=!n.star;renderList()},
   rowDelete:(b,n)=>remove(n),

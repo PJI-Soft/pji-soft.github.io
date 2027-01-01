@@ -6,12 +6,14 @@
 .jd{
   --bg:#1b1d20;--panel:#222427;--line:#35383d;--text:#eceae4;--muted:#a3a6ac;--accent:#e6bc66;--gold:#e0b050;--ongold:#1b1d20;
   --wave:#4a4e55;--waveloud:#8f836b;--goldquiet:#a47c34;--hover:#2f3237;--sel:#332d1f;--danger:#ff8a80;--idle:#6e727a;--scrim:rgba(10,11,12,.6);
+  --disc1:#3a3d43;--disc2:#24272b;--disc-rim:rgba(224,176,80,.42);--disc-shadow:rgba(0,0,0,.5);
   position:absolute;top:0;left:0;width:1286px;height:833px;transform-origin:0 0;display:flex;flex-direction:column;overflow:hidden;
   background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:10px;
   font:13px/1.35 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif;text-align:left;
 }
 .jd.light{--bg:#f6f6f7;--panel:#ecedef;--line:#d3d5d9;--text:#1f2124;--muted:#5a5d64;--accent:#7a5406;--gold:#c8932b;--ongold:#1f2124;
-  --wave:#b4b7bd;--waveloud:#8c8372;--goldquiet:#e2c386;--hover:#e1e3e6;--sel:#f1e4c3;--danger:#b3261e;--idle:#a0a3a9;--scrim:rgba(40,42,46,.35)}
+  --wave:#b4b7bd;--waveloud:#8c8372;--goldquiet:#e2c386;--hover:#e1e3e6;--sel:#f1e4c3;--danger:#b3261e;--idle:#a0a3a9;--scrim:rgba(40,42,46,.35);
+  --disc1:#fff;--disc2:#e4e5e8;--disc-rim:rgba(200,147,43,.6);--disc-shadow:rgba(0,0,0,.25)}
 .jd [hidden]{display:none!important}
 .jd button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .jd button:focus-visible,.jd [tabindex]:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
@@ -40,11 +42,14 @@
 
 .jd-main{display:flex;flex:1;min-height:0}
 .jd-side{position:relative;width:340px;flex:none;display:flex;flex-direction:column;background:var(--panel);border-right:1px solid var(--line);min-height:0}
-.jd-head{display:flex;align-items:center;gap:8px;padding:14px 16px 6px 20px;color:var(--muted);font-size:12px}
+.jd-head{display:flex;align-items:center;gap:6px;padding:14px 16px 6px 20px;color:var(--muted);font-size:12px;white-space:nowrap}
+.jd-head>*{flex:none}
 .jd-head b{font-weight:600}
 .jd .pill{display:flex;align-items:center;gap:6px;height:26px;padding:0 10px;border-radius:13px;border:1px solid var(--line);color:var(--muted);font-size:12px}
 .jd .pill i{width:7px;height:7px;border-radius:50%;background:var(--gold)}
-.jd .pill.star{width:34px;justify-content:center;padding:0;margin-left:-2px}
+.jd .pill.star{width:34px;justify-content:center;padding:0}
+.jd .add{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;color:var(--accent);border:1.2px solid var(--gold);
+  background:linear-gradient(var(--disc1),var(--disc2));box-shadow:0 2px 5px var(--disc-shadow)}
 .jd-head .pill:first-of-type{margin-left:auto}
 .jd .pill:hover{background:var(--hover)}
 .jd .pill[aria-pressed=true]{border-color:var(--gold);background:var(--sel);color:var(--text)}
@@ -97,7 +102,10 @@
 .jd-text+.save{align-self:flex-end;margin-top:8px}
 
 .jd-player{display:flex;align-items:center;padding:12px 20px;border-top:1px solid var(--line);flex:none}
-.jd-player .skip{width:38px;padding:0;justify-content:center;position:relative}
+.jd .jd-player .skip,.jd .rim{background:linear-gradient(var(--disc1),var(--disc2));border:1px solid var(--disc-rim);box-shadow:0 2px 5px var(--disc-shadow);color:var(--accent)}
+.jd .jd-player .skip{width:36px;height:36px;border-radius:50%;padding:0;justify-content:center;position:relative;margin:0 2px}
+.jd .jd-player .skip:hover,.jd .rim:hover{border-color:var(--gold)}
+.jd .jd-player .skip:active,.jd .rim:active{transform:scale(.92)}
 .jd-player .skip em{position:absolute;font:600 10px/1 "Segoe UI",system-ui,sans-serif;font-style:normal;top:12px}
 .jd-player .round{margin:0 10px}
 .jd-time{font-size:12px;min-width:36px;text-align:right;margin-left:10px}
@@ -116,8 +124,7 @@
 @keyframes jd-blink{50%{opacity:.25}}
 .jd-recpage canvas{width:min(440px,90%);height:64px;margin-top:40px}
 .jd-recpage .ctl{display:flex;align-items:center;justify-content:space-between;width:min(330px,90%);margin-top:40px}
-.jd .rim{display:grid;place-items:center;width:56px;height:56px;border-radius:50%;border:1.2px solid var(--gold);color:var(--accent)}
-.jd .rim:hover{background:var(--sel)}
+.jd .rim{display:grid;place-items:center;width:56px;height:56px;border-radius:50%}
 .jd-recpage .round{width:80px;height:80px}
 
 .jd-empty{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;color:var(--muted);font-size:20px}
